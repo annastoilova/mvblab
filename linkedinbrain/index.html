@@ -1,0 +1,1188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My LinkedIn Second Brain | Anna Stoilova</title>
+<meta name="description" content="Give AI useful context about your business, voice and goals. Copy the starter template and prompt to create more relevant LinkedIn post ideas.">
+<link rel="canonical" href="https://mvblab.com/linkedinbrain/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="My LinkedIn Second Brain | Anna Stoilova">
+<meta property="og:description" content="Give AI useful context about your business, voice and goals. Copy the starter template and prompt to create more relevant LinkedIn post ideas.">
+<meta property="og:url" content="https://mvblab.com/linkedinbrain/">
+<meta property="og:image" content="https://mvblab.com/linkedinbrain/assets/my-linkedin-second-brain.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="My LinkedIn Second Brain | Anna Stoilova">
+<meta name="twitter:description" content="Give AI useful context about your business, voice and goals. Copy the starter template and prompt to create more relevant LinkedIn post ideas.">
+<meta name="twitter:image" content="https://mvblab.com/linkedinbrain/assets/my-linkedin-second-brain.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230A66C2'/%3E%3Cg fill='none' stroke='white' stroke-width='1.6'%3E%3Ccircle cx='11' cy='12' r='2.6'/%3E%3Ccircle cx='21' cy='10' r='2'/%3E%3Ccircle cx='23' cy='19' r='2.6'/%3E%3Ccircle cx='13' cy='22' r='2'/%3E%3Cpath d='M13.4 12.8 19.2 10.7M22.6 12 22.9 16.4M20.6 19.3 15.6 21.4M13.2 14.6 13.1 20'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --blue:       #0A66C2;
+    --blue-deep:  #074E95;
+    --navy:       #0C2238;
+    --navy-soft:  #41586E;
+    --pale:       #EEF4FB;
+    --pale-deep:  #DFEBF8;
+    --line:       #D6E3F1;
+    --panel-dark: #0B2036;
+    --white:      #FFFFFF;
+    --font-head:  'Plus Jakarta Sans', sans-serif;
+    --font-body:  'DM Sans', sans-serif;
+    --radius-lg:  20px;
+    --radius-md:  14px;
+  }
+
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: var(--font-body);
+    color: var(--navy);
+    background: var(--white);
+    line-height: 1.65;
+    font-size: 17px;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  .container {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 0 28px;
+  }
+
+  .sr-only {
+    position: absolute;
+    width: 1px; height: 1px;
+    padding: 0; margin: -1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+    border: 0;
+  }
+
+  .skip-link {
+    position: absolute;
+    left: 16px; top: -60px;
+    z-index: 200;
+    background: var(--blue);
+    color: #fff;
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: top 0.2s ease;
+  }
+  .skip-link:focus { top: 12px; }
+
+  :focus-visible {
+    outline: 3px solid var(--blue);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+
+  /* ═══ HEADER ═══ */
+  .site-header {
+    background: var(--white);
+    border-bottom: 1px solid var(--line);
+  }
+  .site-header .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding-top: 18px;
+    padding-bottom: 18px;
+  }
+  .wordmark {
+    font-family: var(--font-head);
+    font-weight: 800;
+    font-size: 17px;
+    letter-spacing: -0.01em;
+    color: var(--navy);
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .wordmark:hover .wordmark-name { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+  .wordmark-mark {
+    width: 30px; height: 30px;
+    border-radius: 8px;
+    background: var(--blue);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: none;
+  }
+  .site-header-tag {
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--navy-soft);
+    text-align: right;
+  }
+
+  /* ═══ HERO ═══ */
+  .hero {
+    background:
+      radial-gradient(1100px 500px at 85% -10%, rgba(255,255,255,0.14), transparent 60%),
+      linear-gradient(135deg, #0A66C2 0%, #074E95 100%);
+    color: var(--white);
+    padding: 72px 0 76px;
+  }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 56px;
+    align-items: center;
+  }
+  .hero-eyebrow {
+    font-family: var(--font-head);
+    font-size: 12.5px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: #D8E9FB;
+    margin-bottom: 18px;
+  }
+  .hero h1 {
+    font-family: var(--font-head);
+    font-weight: 800;
+    font-size: clamp(2.1rem, 4.6vw, 3.3rem);
+    line-height: 1.08;
+    letter-spacing: -0.02em;
+    margin-bottom: 14px;
+  }
+  .hero-subtitle {
+    font-family: var(--font-head);
+    font-weight: 600;
+    font-size: clamp(1.1rem, 2.2vw, 1.35rem);
+    color: #DCEDFC;
+    margin-bottom: 22px;
+    letter-spacing: -0.01em;
+  }
+  .hero-intro {
+    max-width: 54ch;
+    font-size: 1.05rem;
+    color: rgba(255,255,255,0.88);
+    margin-bottom: 30px;
+  }
+  .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 18px; }
+  .btn-hero {
+    display: inline-block;
+    background: var(--white);
+    color: var(--blue-deep);
+    font-family: var(--font-head);
+    font-weight: 800;
+    font-size: 16px;
+    text-decoration: none;
+    padding: 15px 32px;
+    border-radius: 999px;
+    border: 2px solid var(--white);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  .btn-hero:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 28px rgba(4, 30, 58, 0.35);
+  }
+  .hero-support {
+    font-size: 14.5px;
+    color: #D8E9FB;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .hero-visual { display: flex; justify-content: center; }
+  .hero-visual img {
+    width: 100%;
+    max-width: 380px;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: var(--radius-lg);
+    border: 1px solid rgba(255,255,255,0.22);
+    box-shadow: 0 24px 60px rgba(4, 26, 50, 0.4);
+    display: block;
+  }
+
+  /* ═══ SECTIONS ═══ */
+  section { scroll-margin-top: 24px; }
+
+  .section { padding: 84px 0; }
+  .section-tint  { background: var(--white); }
+  .section-pale  { background: var(--pale); }
+
+  .prose { max-width: 720px; }
+
+  .section-number {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 14px;
+  }
+  .section-number .num {
+    font-family: var(--font-head);
+    font-weight: 800;
+    font-size: 15px;
+    letter-spacing: 0.1em;
+    color: var(--blue);
+  }
+  .section-number .rule {
+    height: 2px;
+    width: 44px;
+    background: var(--blue);
+    border-radius: 2px;
+    opacity: 0.4;
+  }
+
+  h2 {
+    font-family: var(--font-head);
+    font-weight: 800;
+    font-size: clamp(1.55rem, 3vw, 2.05rem);
+    line-height: 1.18;
+    letter-spacing: -0.015em;
+    color: var(--navy);
+    margin-bottom: 18px;
+  }
+
+  .lead {
+    font-size: 1.08rem;
+    color: var(--navy-soft);
+  }
+
+  /* Outcome note panel */
+  .note-panel {
+    margin-top: 34px;
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--blue);
+    border-radius: var(--radius-md);
+    padding: 20px 24px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    max-width: 720px;
+    font-size: 15.5px;
+    color: var(--navy-soft);
+  }
+  .section-pale .note-panel { background: var(--white); }
+  .note-panel svg { flex: none; margin-top: 3px; }
+  .note-panel strong { color: var(--navy); }
+
+  /* ═══ CARDS ═══ */
+  .card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 18px;
+    margin: 40px 0 8px;
+  }
+  .card {
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-md);
+    padding: 26px 26px 24px;
+  }
+  .card h3 {
+    font-family: var(--font-head);
+    font-weight: 800;
+    font-size: 14px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--blue);
+    margin-bottom: 10px;
+  }
+  .card p { font-size: 15.5px; color: var(--navy-soft); }
+
+  /* ═══ COPY PANELS ═══ */
+  .copy-panel {
+    margin-top: 40px;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-lg);
+    background: var(--white);
+    overflow: hidden;
+  }
+  .copy-panel-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    padding: 16px 22px;
+    background: var(--pale);
+    border-bottom: 1px solid var(--line);
+  }
+  .copy-panel-label {
+    font-family: var(--font-head);
+    font-weight: 700;
+    font-size: 15px;
+    color: var(--navy);
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+  }
+  .copy-panel-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+
+  .btn {
+    font-family: var(--font-head);
+    font-weight: 700;
+    font-size: 14.5px;
+    border-radius: 999px;
+    padding: 11px 22px;
+    cursor: pointer;
+    border: 2px solid transparent;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    transition: background 0.15s ease, color 0.15s ease, transform 0.15s ease;
+    min-height: 44px;
+  }
+  .btn svg { flex: none; }
+  .btn-primary { background: var(--blue); color: var(--white); }
+  .btn-primary:hover { background: var(--blue-deep); }
+  .btn-ghost { background: var(--white); color: var(--blue-deep); border-color: var(--blue); }
+  .btn-ghost:hover { background: var(--pale); }
+  .btn-copied { background: #0E7A45 !important; color: var(--white) !important; border-color: #0E7A45 !important; }
+  .btn:active { transform: translateY(1px); }
+
+  .copy-region {
+    font-family: var(--font-body);
+    font-size: 15px;
+    line-height: 1.75;
+    color: var(--navy);
+    padding: 26px 26px 30px;
+    white-space: pre-wrap;
+    overflow-wrap: break-word;
+    tab-size: 2;
+  }
+  .copy-region .tpl-heading {
+    font-family: var(--font-head);
+    font-weight: 800;
+    font-size: 16px;
+    letter-spacing: 0.04em;
+    color: var(--navy);
+  }
+
+  .copy-fallback {
+    display: none;
+    margin: 0 22px 18px;
+    padding: 14px 18px;
+    background: #FFF6E5;
+    border: 1px solid #F0D9A8;
+    border-radius: 10px;
+    font-size: 14.5px;
+    color: #6B4E12;
+  }
+  .copy-fallback.show { display: block; }
+
+  .panel-caption {
+    margin-top: 16px;
+    font-size: 15px;
+    color: var(--navy-soft);
+    max-width: 720px;
+  }
+  .panel-caption strong { color: var(--navy); }
+
+  /* Dark prompt panels */
+  .prompt-panel {
+    margin-top: 38px;
+    background: var(--panel-dark);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    border: 1px solid #12314E;
+  }
+  .prompt-panel .copy-panel-bar {
+    background: #102A44;
+    border-bottom: 1px solid #1B3A58;
+  }
+  .prompt-panel .copy-panel-label { color: #DCEAF9; }
+  .prompt-panel .copy-region { color: #E7F0FA; padding: 26px 26px 30px; }
+
+  /* ═══ STEPS (section 02) ═══ */
+  .steps {
+    margin-top: 34px;
+    display: grid;
+    gap: 14px;
+    max-width: 720px;
+  }
+  .step {
+    display: flex;
+    gap: 18px;
+    align-items: flex-start;
+    background: var(--pale);
+    border: 1px solid var(--pale-deep);
+    border-radius: var(--radius-md);
+    padding: 20px 24px;
+  }
+  .step-num {
+    flex: none;
+    width: 34px; height: 34px;
+    border-radius: 50%;
+    background: var(--blue);
+    color: var(--white);
+    font-family: var(--font-head);
+    font-weight: 800;
+    font-size: 15px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 2px;
+  }
+  .step p { font-size: 15.5px; color: var(--navy); }
+  .step-note {
+    margin-top: 26px;
+    font-size: 15.5px;
+    color: var(--navy-soft);
+    max-width: 720px;
+  }
+
+  .quiet-note {
+    margin-top: 22px;
+    font-size: 14.5px;
+    color: var(--navy-soft);
+    max-width: 720px;
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+  }
+  .quiet-note svg { flex: none; margin-top: 3px; }
+
+  /* ═══ COMMUNITY ═══ */
+  .community-panel {
+    background: linear-gradient(135deg, #0A66C2 0%, #074E95 100%);
+    border-radius: var(--radius-lg);
+    color: var(--white);
+    padding: 44px 48px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .community-kicker {
+    font-family: var(--font-head);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #D8E9FB;
+    margin-bottom: 12px;
+  }
+  .community-panel h2 { color: var(--white); margin-bottom: 14px; }
+  .community-panel p { color: rgba(255,255,255,0.88); max-width: 58ch; font-size: 15.5px; }
+  .community-panel p + p { margin-top: 10px; }
+  .community-actions { margin-top: 26px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px; }
+  .btn-community {
+    background: var(--white);
+    color: var(--blue-deep);
+  }
+  .btn-community:hover { background: #EAF3FC; }
+  .community-support { font-size: 13.5px; color: #D8E9FB; }
+
+  /* ═══ PDF DOWNLOAD ═══ */
+  .pdf-block { padding: 64px 0 76px; text-align: center; }
+  .pdf-block p { font-size: 15px; color: var(--navy-soft); margin-bottom: 14px; }
+  .pdf-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-family: var(--font-head);
+    font-weight: 700;
+    font-size: 15.5px;
+    color: var(--blue-deep);
+    text-decoration: none;
+    border: 2px solid var(--blue);
+    border-radius: 999px;
+    padding: 11px 24px;
+    min-height: 44px;
+    transition: background 0.15s ease;
+  }
+  .pdf-link:hover { background: var(--pale); }
+
+  /* ═══ FOOTER ═══ */
+  .site-footer {
+    background: var(--panel-dark);
+    color: #B9CBDD;
+    padding: 34px 0;
+    font-size: 14.5px;
+  }
+  .site-footer .container {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px 24px;
+  }
+  .footer-brand { color: #E7F0FA; font-family: var(--font-head); font-weight: 700; }
+  .footer-brand span { color: #6FA3D6; font-weight: 500; padding: 0 7px; }
+  .footer-link { color: #BAD6F4; text-decoration: none; font-weight: 500; }
+  .footer-link:hover { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+
+  /* ═══ RESPONSIVE ═══ */
+  @media (max-width: 880px) {
+    .hero { padding: 56px 0 60px; }
+    .hero-grid { grid-template-columns: 1fr; gap: 40px; }
+    .hero-visual img { max-width: 300px; }
+    .section { padding: 64px 0; }
+    .community-panel { padding: 34px 26px; }
+    .site-header-tag { display: none; }
+  }
+  @media (max-width: 540px) {
+    body { font-size: 16px; }
+    .container { padding: 0 20px; }
+    .copy-panel-bar { padding: 14px 16px; }
+    .copy-region { padding: 20px 18px 24px; }
+    .card { padding: 22px 20px; }
+    .hero-actions .btn-hero { width: 100%; justify-content: center; text-align: center; }
+    .copy-panel-actions { width: 100%; }
+    .copy-panel-actions .btn { flex: 1 1 auto; justify-content: center; }
+  }
+
+  /* ═══ SUBSCRIBE MODAL ═══ */
+  .modal-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 150;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    background: rgba(7, 26, 46, 0.62);
+  }
+  .modal-overlay.open { display: flex; }
+  .modal {
+    position: relative;
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    max-width: 440px;
+    width: 100%;
+    max-height: calc(100vh - 48px);
+    overflow-y: auto;
+    padding: 44px 36px 30px;
+    box-shadow: 0 30px 80px rgba(4, 26, 50, 0.45);
+    text-align: center;
+  }
+  .modal-close {
+    position: absolute;
+    top: 12px; right: 12px;
+    width: 40px; height: 40px;
+    border: none;
+    background: transparent;
+    border-radius: 50%;
+    cursor: pointer;
+    color: var(--navy-soft);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .modal-close:hover { background: var(--pale); color: var(--navy); }
+  .modal-kicker {
+    font-family: var(--font-head);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--blue);
+    margin-bottom: 10px;
+  }
+  .modal h2 {
+    font-size: clamp(1.3rem, 4vw, 1.55rem);
+    margin-bottom: 10px;
+  }
+  .modal-desc {
+    font-size: 15px;
+    color: var(--navy-soft);
+    margin-bottom: 22px;
+  }
+  .kit-embed { text-align: left; }
+  /* Kit form inside the modal: blend with the card, brand the controls.
+     The form's own header is hidden — the modal title carries the framing. */
+  .kit-embed .formkit-form { border: none !important; background: transparent !important; }
+  .kit-embed .formkit-header,
+  .kit-embed .formkit-subheader { display: none; }
+  .kit-embed .formkit-fields { margin-top: 4px !important; }
+  .kit-embed .formkit-input {
+    border-radius: 10px !important;
+    border-color: var(--line) !important;
+    padding: 13px 14px !important;
+    font-family: var(--font-body) !important;
+  }
+  .kit-embed .formkit-submit {
+    background-color: var(--blue) !important;
+    border-radius: 999px !important;
+    margin-bottom: 10px !important;
+  }
+  .kit-embed .formkit-submit > span {
+    padding: 13px 24px !important;
+    font-family: var(--font-head) !important;
+    font-weight: 700 !important;
+  }
+  .modal-skip {
+    display: inline-block;
+    margin-top: 18px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-family: var(--font-body);
+    font-size: 14px;
+    color: var(--navy-soft);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    padding: 8px 10px;
+    min-height: 44px;
+  }
+  .modal-skip:hover { color: var(--navy); }
+
+  /* ═══ REDUCED MOTION ═══ */
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after {
+      transition-duration: 0.01ms !important;
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+    }
+  }
+</style>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header">
+  <div class="container">
+    <a class="wordmark" href="https://mvblab.com" aria-label="Anna Stoilova — back to the main site">
+      <span class="wordmark-mark" aria-hidden="true">
+        <svg width="17" height="17" viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2">
+          <circle cx="11" cy="12" r="3"/><circle cx="21" cy="10" r="2.2"/><circle cx="23" cy="19" r="3"/><circle cx="13" cy="22" r="2.2"/>
+          <path d="M13.4 12.8 19.2 10.7M22.6 12 22.9 16.4M20.6 19.3 15.6 21.4M13.2 14.6 13.1 20"/>
+        </svg>
+      </span>
+      <span class="wordmark-name">Anna Stoilova</span>
+    </a>
+    <p class="site-header-tag">LinkedIn Leads for Founders</p>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ═══ 1 · HERO ═══ -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <p class="hero-eyebrow">A free starter resource by Anna Stoilova</p>
+        <h1 id="hero-title">My LinkedIn Second Brain</h1>
+        <p class="hero-subtitle">The starter guide to giving AI context about you.</p>
+        <p class="hero-intro">Your experience, your opinions, your goals. Give AI a useful starting point so it can help you create content that sounds like you and reflects what you actually do.</p>
+        <div class="hero-actions">
+          <a class="btn-hero" href="#build">Build my context</a>
+          <span class="hero-support">
+            <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 1.5 14 5v6L8 14.5 2 11V5l6-3.5Z" stroke="#D8E9FB" stroke-width="1.5" stroke-linejoin="round"/><circle cx="8" cy="8" r="1.8" fill="#D8E9FB"/></svg>
+            Use this with your existing AI tool.
+          </span>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="assets/my-linkedin-second-brain.jpg" alt="Abstract illustration of a brain formed from connected nodes and lines on a blue background." width="380" height="380">
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ 2 · WHAT YOU'LL LEAVE WITH ═══ -->
+  <section class="section section-tint" aria-labelledby="outcome-heading">
+    <div class="container">
+      <div class="prose">
+        <h2 id="outcome-heading">One document. A better starting point.</h2>
+        <p class="lead">Create a reusable context document about your business, audience and voice. Then use the starter prompt to turn that context into three LinkedIn post ideas grounded in your experience.</p>
+        <p class="lead" style="margin-top:12px;">Start with a short, useful version. Add detail as you work.</p>
+        <div class="note-panel">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="8.5" stroke="#0A66C2" stroke-width="1.6"/><path d="M10 9v5" stroke="#0A66C2" stroke-width="1.8" stroke-linecap="round"/><circle cx="10" cy="6.2" r="1.1" fill="#0A66C2"/></svg>
+          <p><strong>A note on the name:</strong> “second brain” here means a collection of context you maintain and reuse. Your AI tool may not remember it automatically between conversations.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ 3 · BUILD YOUR CONTEXT ═══ -->
+  <section class="section section-pale" id="build" aria-labelledby="build-heading">
+    <div class="container">
+      <div class="prose">
+        <div class="section-number" aria-hidden="true"><span class="num">01</span><span class="rule"></span></div>
+        <h2 id="build-heading">Give your AI the context that matters</h2>
+        <p class="lead">You don’t need to upload everything. Start with these five areas.</p>
+      </div>
+
+      <div class="card-grid">
+        <article class="card">
+          <h3>Audience + offer</h3>
+          <p>Who do you help, what problem do they face, and what do you offer?</p>
+        </article>
+        <article class="card">
+          <h3>Experience + proof</h3>
+          <p>Add two or three real stories or lessons. Include results you can back up.</p>
+        </article>
+        <article class="card">
+          <h3>Voice + opinions</h3>
+          <p>Share examples of your writing, views you hold, and phrases you use or avoid.</p>
+        </article>
+        <article class="card">
+          <h3>Goals + direction</h3>
+          <p>Explain what you want LinkedIn to help you achieve and what matters right now.</p>
+        </article>
+        <article class="card">
+          <h3>Projects + decisions</h3>
+          <p>Describe what you’re working on, what you’ve decided, and what is still uncertain.</p>
+        </article>
+      </div>
+
+      <div class="copy-panel">
+        <div class="copy-panel-bar">
+          <span class="copy-panel-label">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="4.5" y="1.5" width="8" height="11" rx="1.5" stroke="#0A66C2" stroke-width="1.5"/><path d="M2.5 4v9a1.5 1.5 0 0 0 1.5 1.5h6.5" stroke="#0A66C2" stroke-width="1.5" stroke-linecap="round"/></svg>
+            Context template
+          </span>
+          <div class="copy-panel-actions">
+            <button type="button" class="btn btn-primary" data-copy="template-text" data-name="context template">
+              <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="5.5" y="5.5" width="8" height="8" rx="1.5" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 3.5H4A1.5 1.5 0 0 0 2.5 5v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+              Copy context template
+            </button>
+            <button type="button" class="btn btn-ghost" id="download-template">
+              <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 2v8m0 0 3-3m-3 3L5 7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12.5h11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+              Download context template (.txt)
+            </button>
+          </div>
+        </div>
+        <div class="copy-fallback" id="fallback-template-text" role="alert"></div>
+<pre class="copy-region" id="template-text" tabindex="0" aria-label="My LinkedIn Context template — select and copy"><span class="tpl-heading">MY LINKEDIN CONTEXT</span>
+Updated: [date]
+
+AUDIENCE + OFFER
+I help: [specific people or businesses]
+Their problem: [describe it in their words]
+What I offer: [service or product and the outcome it supports]
+
+EXPERIENCE + PROOF
+My relevant background: [...]
+Real story or lesson 1: [...]
+Real story or lesson 2: [...]
+Results I can back up: [include source or date where useful]
+Claims I should not make: [...]
+
+VOICE + OPINIONS
+Examples of my writing: [paste up to three posts, emails or short pieces]
+Phrases that sound like me: [...]
+Phrases I avoid: [...]
+Views I actually hold: [...]
+
+GOALS + DIRECTION
+My LinkedIn goal: [...]
+My priority this month: [...]
+My posting commitment and available time: [...]
+The action I want relevant readers to take: [...]
+
+PROJECTS + DECISIONS
+Current projects: [...]
+Decisions already made: [...]
+Ideas I have ruled out: [...]
+What is uncertain or outdated: [...]
+Details to keep out of public content: [...]</pre>
+      </div>
+      <p class="panel-caption">Copy this into a document called <strong>“My LinkedIn Context”</strong> and fill it in. Short answers are fine. If something is unclear, say so.</p>
+    </div>
+  </section>
+
+  <!-- ═══ 4 · USE YOUR CONTEXT ═══ -->
+  <section class="section section-tint" id="use" aria-labelledby="use-heading">
+    <div class="container">
+      <div class="prose">
+        <div class="section-number" aria-hidden="true"><span class="num">02</span><span class="rule"></span></div>
+        <h2 id="use-heading">Give it to your AI tool</h2>
+        <p class="lead">Paste or attach your completed document in a conversation. If your tool supports project files, you can keep it there.</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <span class="step-num" aria-hidden="true">1</span>
+          <p>Paste or attach your <strong>My LinkedIn Context</strong> document in a conversation with your AI tool.</p>
+        </div>
+        <div class="step">
+          <span class="step-num" aria-hidden="true">2</span>
+          <p>Ask the AI to <strong>summarise what it understands</strong> before asking it to write.</p>
+        </div>
+        <div class="step">
+          <span class="step-num" aria-hidden="true">3</span>
+          <p><strong>Correct anything</strong> that feels inaccurate, vague or unlike you.</p>
+        </div>
+      </div>
+      <p class="step-note">You can use this approach with the AI tool you already have.</p>
+    </div>
+  </section>
+
+  <!-- ═══ 5 · STARTER PROMPT ═══ -->
+  <section class="section section-pale" id="prompt" aria-labelledby="prompt-heading">
+    <div class="container">
+      <div class="prose">
+        <div class="section-number" aria-hidden="true"><span class="num">03</span><span class="rule"></span></div>
+        <h2 id="prompt-heading">Turn your context into post ideas</h2>
+        <p class="lead">Once you’ve added your context, copy this prompt into the same conversation.</p>
+      </div>
+
+      <div class="prompt-panel">
+        <div class="copy-panel-bar">
+          <span class="copy-panel-label">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M6 12.8 3.2 10l-1.7 1.7L6 16l8.5-8.5L12.8 6 6 12.8Z" stroke="#8FBEE8" stroke-width="1.5" stroke-linejoin="round"/></svg>
+            Starter prompt
+          </span>
+          <div class="copy-panel-actions">
+            <button type="button" class="btn btn-primary" data-copy="starter-text" data-name="starter prompt">
+              <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="5.5" y="5.5" width="8" height="8" rx="1.5" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 3.5H4A1.5 1.5 0 0 0 2.5 5v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+              Copy starter prompt
+            </button>
+          </div>
+        </div>
+        <div class="copy-fallback" id="fallback-starter-text" role="alert"></div>
+<pre class="copy-region" id="starter-text" tabindex="0" aria-label="Starter prompt — select and copy">Use the My LinkedIn Context document I have provided as source material.
+
+First summarise who I help, what I offer, my voice and my current goal. Flag contradictions or missing information; do not guess. Ask up to three questions if you need answers before proceeding.
+
+Then suggest three distinct LinkedIn post angles grounded in my real experience.
+
+For each, give:
+- An opening line.
+- The audience problem it addresses.
+- The specific detail from my context that supports it.
+- Why it fits my current goal.
+
+Do not draft full posts yet.
+
+Never invent quotes, clients, numbers, achievements or opinions. Label assumptions and keep private details out of public copy. If there is not enough evidence, explain what is missing.</pre>
+      </div>
+      <p class="panel-caption">Choose the idea you have something real to say about. Correct the direction before asking for a full draft.</p>
+    </div>
+  </section>
+
+  <!-- ═══ 6 · KEEP IT USEFUL ═══ -->
+  <section class="section section-tint" id="update" aria-labelledby="update-heading">
+    <div class="container">
+      <div class="prose">
+        <div class="section-number" aria-hidden="true"><span class="num">04</span><span class="rule"></span></div>
+        <h2 id="update-heading">Update it as you go</h2>
+        <p class="lead">Your context will change. After a useful session, capture new decisions, corrections and lessons in your document.</p>
+        <p class="lead" style="margin-top:12px;">Review changes yourself, add the date and use the latest version next time. Reattach it when needed; memory works differently across AI tools.</p>
+      </div>
+
+      <div class="prompt-panel">
+        <div class="copy-panel-bar">
+          <span class="copy-panel-label">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M13.5 8a5.5 5.5 0 1 1-1.6-3.9M13.5 2.5v2.7h-2.7" stroke="#8FBEE8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Update prompt
+          </span>
+          <div class="copy-panel-actions">
+            <button type="button" class="btn btn-primary" data-copy="update-text" data-name="update prompt">
+              <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="5.5" y="5.5" width="8" height="8" rx="1.5" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 3.5H4A1.5 1.5 0 0 0 2.5 5v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+              Copy update prompt
+            </button>
+          </div>
+        </div>
+        <div class="copy-fallback" id="fallback-update-text" role="alert"></div>
+<pre class="copy-region" id="update-text" tabindex="0" aria-label="Update prompt — select and copy">List the new decisions and factual corrections from this conversation. Separate confirmed changes from suggestions. Draft a short update for My LinkedIn Context for me to review.</pre>
+      </div>
+
+      <p class="quiet-note">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 1.5 13.5 3.8v4c0 3.1-2.2 5.6-5.5 6.7C4.7 13.4 2.5 10.9 2.5 7.8v-4L8 1.5Z" stroke="#41586E" stroke-width="1.4" stroke-linejoin="round"/></svg>
+        <span>Use anonymised client examples and shareable information. Leave out passwords, private messages and confidential documents.</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- ═══ 7 · COMMUNITY ═══ -->
+  <section class="section section-pale" id="community" aria-labelledby="community-heading">
+    <div class="container">
+      <div class="community-panel">
+        <p class="community-kicker">Optional next step</p>
+        <h2 id="community-heading">Put your second brain to work on LinkedIn</h2>
+        <p>Inside LinkedIn Leads for Founders, start with practical lessons to improve your profile, clarify your message and create useful content.</p>
+        <p>Premium adds the AI writing system, inbound conversation workflow and 30-day content plan.</p>
+        <div class="community-actions">
+          <a class="btn btn-community" href="https://www.skool.com/mvb/about">Explore LinkedIn Leads for Founders</a>
+          <span class="community-support">See the current membership options and what’s included.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ PDF DOWNLOAD ═══ -->
+  <div class="pdf-block">
+    <div class="container">
+      <p>Prefer to keep the guide on file?</p>
+      <a class="pdf-link" href="my-linkedin-second-brain.pdf" download>
+        <svg width="17" height="17" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 1.5h5.5L13 5v9.5H4V1.5Z" stroke="#074E95" stroke-width="1.5" stroke-linejoin="round"/><path d="M9 1.5V5h4M6 8.5h4M6 11h4" stroke="#074E95" stroke-width="1.5" stroke-linecap="round"/></svg>
+        Download the PDF guide
+        <span style="font-weight:500; font-size:13px; color:#41586E;">PDF · 2.7 MB</span>
+      </a>
+    </div>
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p class="footer-brand">Anna Stoilova <span>·</span> LinkedIn Leads for Founders</p>
+    <a class="footer-link" href="https://mvblab.com">Back to the main site →</a>
+  </div>
+</footer>
+
+<!-- ═══ SUBSCRIBE MODAL ═══
+     Activates automatically once a Kit form embed script is pasted
+     into the #kit-embed container below. While that container is
+     empty, the modal never appears and the page loads normally. -->
+<div class="modal-overlay" id="subscribe-modal">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-describedby="modal-desc" tabindex="-1" id="subscribe-dialog">
+    <button type="button" class="modal-close" id="modal-close" aria-label="Close and continue to the guide">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 3l10 10M13 3 3 13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+    <p class="modal-kicker">Free resource</p>
+    <h2 id="modal-title">Get Anna's best LinkedIn tips</h2>
+    <p id="modal-desc">Join the newsletter for founders using LinkedIn to grow — practical playbooks, no fluff, unsubscribe anytime.</p>
+    <div class="kit-embed" id="kit-embed">
+      <!-- Kit form 9903420 ("Send me the guide") — pasted from Kit's HTML embed. -->
+      <script src="https://f.convertkit.com/ckjs/ck.5.js"></script>
+      <form action="https://app.kit.com/forms/9903420/subscriptions" class="seva-form formkit-form" method="post" data-sv-form="9903420" data-uid="67123c38b0" data-format="inline" data-version="5" data-options="{&quot;settings&quot;:{&quot;after_subscribe&quot;:{&quot;action&quot;:&quot;message&quot;,&quot;success_message&quot;:&quot;Success! Now check your email to confirm your subscription.&quot;,&quot;redirect_url&quot;:&quot;https://mvblab.com/linkedinbrain&quot;},&quot;analytics&quot;:{&quot;google&quot;:null,&quot;fathom&quot;:null,&quot;facebook&quot;:null,&quot;segment&quot;:null,&quot;pinterest&quot;:null,&quot;sparkloop&quot;:null,&quot;googletagmanager&quot;:null},&quot;modal&quot;:{&quot;trigger&quot;:&quot;timer&quot;,&quot;scroll_percentage&quot;:null,&quot;timer&quot;:5,&quot;devices&quot;:&quot;all&quot;,&quot;show_once_every&quot;:15},&quot;powered_by&quot;:{&quot;show&quot;:true,&quot;url&quot;:&quot;https://kit.com/features/forms?utm_campaign=poweredby&amp;utm_content=form&amp;utm_medium=referral&amp;utm_source=dynamic&quot;},&quot;recaptcha&quot;:{&quot;enabled&quot;:false},&quot;return_visitor&quot;:{&quot;action&quot;:&quot;show&quot;,&quot;custom_content&quot;:&quot;&quot;},&quot;slide_in&quot;:{&quot;display_in&quot;:&quot;bottom_right&quot;,&quot;trigger&quot;:&quot;timer&quot;,&quot;scroll_percentage&quot;:null,&quot;timer&quot;:5,&quot;devices&quot;:&quot;all&quot;,&quot;show_once_every&quot;:15},&quot;sticky_bar&quot;:{&quot;display_in&quot;:&quot;top&quot;,&quot;trigger&quot;:&quot;timer&quot;,&quot;scroll_percentage&quot;:null,&quot;timer&quot;:5,&quot;devices&quot;:&quot;all&quot;,&quot;show_once_every&quot;:15}},&quot;version&quot;:&quot;5&quot;}" min-width="400 500 600 700 800" style="background-color: rgb(255, 255, 255); border-radius: 4px;"><div class="formkit-background" style="opacity: 0.2;"></div><div data-style="minimal"><div class="formkit-header" data-element="header" style="color: rgb(77, 77, 77); font-size: 27px; font-weight: 700;"><h2>Send me the guide</h2></div><div class="formkit-subheader" data-element="subheader" style="color: rgb(104, 104, 104); font-size: 18px;"><p>​</p></div><ul class="formkit-alert formkit-alert-error" data-element="errors" data-group="alert"></ul><div data-element="fields" data-stacked="false" class="seva-fields formkit-fields"><div class="formkit-field"><input class="formkit-input" name="email_address" aria-label="Email Address" placeholder="Email Address" required="" type="email" style="color: rgb(0, 0, 0); border-color: rgb(227, 227, 227); border-radius: 4px; font-weight: 400;"></div><button data-element="submit" class="formkit-submit formkit-submit" style="color: rgb(255, 255, 255); background-color: rgb(22, 119, 190); border-radius: 4px; font-weight: 400;"><div class="formkit-spinner"><div></div><div></div><div></div></div><span class="">Subscribe</span></button></div><div class="formkit-guarantee" data-element="guarantee" style="color: rgb(77, 77, 77); font-size: 13px; font-weight: 400;">We won't send you spam. Unsubscribe at any time.</div><div class="formkit-powered-by-convertkit-container"><a href="https://kit.com/features/forms?utm_campaign=poweredby&amp;utm_content=form&amp;utm_medium=referral&amp;utm_source=dynamic" data-element="powered-by" class="formkit-powered-by-convertkit" data-variant="dark" target="_blank" rel="nofollow noopener">Built with Kit</a></div></div><style>.formkit-form[data-uid="67123c38b0"] *{box-sizing:border-box;}.formkit-form[data-uid="67123c38b0"]{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;}.formkit-form[data-uid="67123c38b0"] legend{border:none;font-size:inherit;margin-bottom:10px;padding:0;position:relative;display:table;}.formkit-form[data-uid="67123c38b0"] fieldset{border:0;padding:0.01em 0 0 0;margin:0;min-width:0;}.formkit-form[data-uid="67123c38b0"] body:not(:-moz-handler-blocked) fieldset{display:table-cell;}.formkit-form[data-uid="67123c38b0"] h1,.formkit-form[data-uid="67123c38b0"] h2,.formkit-form[data-uid="67123c38b0"] h3,.formkit-form[data-uid="67123c38b0"] h4,.formkit-form[data-uid="67123c38b0"] h5,.formkit-form[data-uid="67123c38b0"] h6{color:inherit;font-size:inherit;font-weight:inherit;}.formkit-form[data-uid="67123c38b0"] h2{font-size:1.5em;margin:1em 0;}.formkit-form[data-uid="67123c38b0"] h3{font-size:1.17em;margin:1em 0;}.formkit-form[data-uid="67123c38b0"] p{color:inherit;font-size:inherit;font-weight:inherit;}.formkit-form[data-uid="67123c38b0"] ol:not([template-default]),.formkit-form[data-uid="67123c38b0"] ul:not([template-default]),.formkit-form[data-uid="67123c38b0"] blockquote:not([template-default]){text-align:left;}.formkit-form[data-uid="67123c38b0"] p:not([template-default]),.formkit-form[data-uid="67123c38b0"] hr:not([template-default]),.formkit-form[data-uid="67123c38b0"] blockquote:not([template-default]),.formkit-form[data-uid="67123c38b0"] ol:not([template-default]),.formkit-form[data-uid="67123c38b0"] ul:not([template-default]){color:inherit;font-style:initial;}.formkit-form[data-uid="67123c38b0"] .ordered-list,.formkit-form[data-uid="67123c38b0"] .unordered-list{list-style-position:outside !important;padding-left:1em;}.formkit-form[data-uid="67123c38b0"] .list-item{padding-left:0;}.formkit-form[data-uid="67123c38b0"][data-format="modal"]{display:none;}.formkit-form[data-uid="67123c38b0"][data-format="slide in"]{display:none;}.formkit-form[data-uid="67123c38b0"][data-format="sticky bar"]{display:none;}.formkit-sticky-bar .formkit-form[data-uid="67123c38b0"][data-format="sticky bar"]{display:block;}.formkit-form[data-uid="67123c38b0"] .formkit-input,.formkit-form[data-uid="67123c38b0"] .formkit-select,.formkit-form[data-uid="67123c38b0"] .formkit-checkboxes{width:100%;}.formkit-form[data-uid="67123c38b0"] .formkit-button,.formkit-form[data-uid="67123c38b0"] .formkit-submit{border:0;border-radius:5px;color:#ffffff;cursor:pointer;display:inline-block;text-align:center;font-size:15px;font-weight:500;cursor:pointer;margin-bottom:15px;overflow:hidden;padding:0;position:relative;vertical-align:middle;}.formkit-form[data-uid="67123c38b0"] .formkit-button:hover,.formkit-form[data-uid="67123c38b0"] .formkit-submit:hover,.formkit-form[data-uid="67123c38b0"] .formkit-button:focus,.formkit-form[data-uid="67123c38b0"] .formkit-submit:focus{outline:none;}.formkit-form[data-uid="67123c38b0"] .formkit-button:hover > span,.formkit-form[data-uid="67123c38b0"] .formkit-submit:hover > span,.formkit-form[data-uid="67123c38b0"] .formkit-button:focus > span,.formkit-form[data-uid="67123c38b0"] .formkit-submit:focus > span{background-color:rgba(0,0,0,0.1);}.formkit-form[data-uid="67123c38b0"] .formkit-button > span,.formkit-form[data-uid="67123c38b0"] .formkit-submit > span{display:block;-webkit-transition:all 300ms ease-in-out;transition:all 300ms ease-in-out;padding:12px 24px;}.formkit-form[data-uid="67123c38b0"] .formkit-input{background:#ffffff;font-size:15px;padding:12px;border:1px solid #e3e3e3;-webkit-flex:1 0 auto;-ms-flex:1 0 auto;flex:1 0 auto;line-height:1.4;margin:0;-webkit-transition:border-color ease-out 300ms;transition:border-color ease-out 300ms;}.formkit-form[data-uid="67123c38b0"] .formkit-input:focus{outline:none;border-color:#1677be;-webkit-transition:border-color ease 300ms;transition:border-color ease 300ms;}.formkit-form[data-uid="67123c38b0"] .formkit-input::-webkit-input-placeholder{color:inherit;opacity:0.8;}.formkit-form[data-uid="67123c38b0"] .formkit-input::-moz-placeholder{color:inherit;opacity:0.8;}.formkit-form[data-uid="67123c38b0"] .formkit-input:-ms-input-placeholder{color:inherit;opacity:0.8;}.formkit-form[data-uid="67123c38b0"] .formkit-input::placeholder{color:inherit;opacity:0.8;}.formkit-form[data-uid="67123c38b0"] [data-group="dropdown"]{position:relative;display:inline-block;width:100%;}.formkit-form[data-uid="67123c38b0"] [data-group="dropdown"]::before{content:"";top:calc(50% - 2.5px);right:10px;position:absolute;pointer-events:none;border-color:#4f4f4f transparent transparent transparent;border-style:solid;border-width:6px 6px 0 6px;height:0;width:0;z-index:999;}.formkit-form[data-uid="67123c38b0"] [data-group="dropdown"] select{height:auto;width:100%;cursor:pointer;color:#333333;line-height:1.4;margin-bottom:0;padding:0 6px;-webkit-appearance:none;-moz-appearance:none;appearance:none;font-size:15px;padding:12px;padding-right:25px;border:1px solid #e3e3e3;background:#ffffff;}.formkit-form[data-uid="67123c38b0"] [data-group="dropdown"] select:focus{outline:none;}.formkit-form[data-uid="67123c38b0"] [data-group="checkboxes"]{text-align:left;margin:0;}.formkit-form[data-uid="67123c38b0"] [data-group="checkboxes"] [data-group="checkbox"]{margin-bottom:10px;}.formkit-form[data-uid="67123c38b0"] [data-group="checkboxes"] [data-group="checkbox"] *{cursor:pointer;}.formkit-form[data-uid="67123c38b0"] [data-group="checkboxes"] [data-group="checkbox"]:last-of-type{margin-bottom:0;}.formkit-form[data-uid="67123c38b0"] [data-group="checkboxes"] [data-group="checkbox"] input[type="checkbox"]{display:none;}.formkit-form[data-uid="67123c38b0"] [data-group="checkboxes"] [data-group="checkbox"] input[type="checkbox"] + label::after{content:none;}.formkit-form[data-uid="67123c38b0"] [data-group="checkboxes"] [data-group="checkbox"] input[type="checkbox"]:checked + label::after{border-color:#ffffff;content:"";}.formkit-form[data-uid="67123c38b0"] [data-group="checkboxes"] [data-group="checkbox"] input[type="checkbox"]:checked + label::before{background:#10bf7a;border-color:#10bf7a;}.formkit-form[data-uid="67123c38b0"] [data-group="checkboxes"] [data-group="checkbox"] label{position:relative;display:inline-block;padding-left:28px;}.formkit-form[data-uid="67123c38b0"] [data-group="checkboxes"] [data-group="checkbox"] label::before,.formkit-form[data-uid="67123c38b0"] [data-group="checkboxes"] [data-group="checkbox"] label::after{position:absolute;content:"";display:inline-block;}.formkit-form[data-uid="67123c38b0"] [data-group="checkboxes"] [data-group="checkbox"] label::before{height:16px;width:16px;border:1px solid #e3e3e3;background:#ffffff;left:0px;top:3px;}.formkit-form[data-uid="67123c38b0"] [data-group="checkboxes"] [data-group="checkbox"] label::after{height:4px;width:8px;border-left:2px solid #4d4d4d;border-bottom:2px solid #4d4d4d;-webkit-transform:rotate(-45deg);-ms-transform:rotate(-45deg);transform:rotate(-45deg);left:4px;top:8px;}.formkit-form[data-uid="67123c38b0"] .formkit-alert{background:#f9fafb;border:1px solid #e3e3e3;border-radius:5px;-webkit-flex:1 0 auto;-ms-flex:1 0 auto;flex:1 0 auto;list-style:none;margin:25px auto;padding:12px;text-align:center;width:100%;}.formkit-form[data-uid="67123c38b0"] .formkit-alert:empty{display:none;}.formkit-form[data-uid="67123c38b0"] .formkit-alert-success{background:#d3fbeb;border-color:#10bf7a;color:#0c905c;}.formkit-form[data-uid="67123c38b0"] .formkit-alert-error{background:#fde8e2;border-color:#f2643b;color:#ea4110;}.formkit-form[data-uid="67123c38b0"] .formkit-spinner{display:-webkit-box;display:-webkit-flex;display:-ms-flexbox;display:flex;height:0px;width:0px;margin:0 auto;position:absolute;top:0;left:0;right:0;width:0px;overflow:hidden;text-align:center;-webkit-transition:all 300ms ease-in-out;transition:all 300ms ease-in-out;}.formkit-form[data-uid="67123c38b0"] .formkit-spinner > div{margin:auto;width:12px;height:12px;background-color:#fff;opacity:0.3;border-radius:100%;display:inline-block;-webkit-animation:formkit-bouncedelay-formkit-form-data-uid-67123c38b0- 1.4s infinite ease-in-out both;animation:formkit-bouncedelay-formkit-form-data-uid-67123c38b0- 1.4s infinite ease-in-out both;}.formkit-form[data-uid="67123c38b0"] .formkit-spinner > div:nth-child(1){-webkit-animation-delay:-0.32s;animation-delay:-0.32s;}.formkit-form[data-uid="67123c38b0"] .formkit-spinner > div:nth-child(2){-webkit-animation-delay:-0.16s;animation-delay:-0.16s;}.formkit-form[data-uid="67123c38b0"] .formkit-submit[data-active] .formkit-spinner{opacity:1;height:100%;width:50px;}.formkit-form[data-uid="67123c38b0"] .formkit-submit[data-active] .formkit-spinner ~ span{opacity:0;}.formkit-form[data-uid="67123c38b0"] .formkit-powered-by[data-active="false"]{opacity:0.35;}.formkit-form[data-uid="67123c38b0"] .formkit-powered-by-convertkit-container{display:-webkit-box;display:-webkit-flex;display:-ms-flexbox;display:flex;width:100%;margin:10px 0;position:relative;}.formkit-form[data-uid="67123c38b0"] .formkit-powered-by-convertkit-container[data-active="false"]{opacity:0.35;}.formkit-form[data-uid="67123c38b0"] .formkit-powered-by-convertkit{-webkit-align-items:center;-webkit-box-align:center;-ms-flex-align:center;align-items:center;background-color:#ffffff;border-radius:9px;color:#3d3d3d;cursor:pointer;display:block;height:36px;margin:0 auto;opacity:0.95;padding:0;-webkit-text-decoration:none;text-decoration:none;text-indent:100%;-webkit-transition:ease-in-out all 200ms;transition:ease-in-out all 200ms;white-space:nowrap;overflow:hidden;-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;width:157px;background-repeat:no-repeat;background-position:center;background-image:url("data:image/svg+xml;charset=utf8,%3Csvg width='133' height='36' viewBox='0 0 133 36' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0.861 25.5C0.735 25.5 0.651 25.416 0.651 25.29V10.548C0.651 10.422 0.735 10.338 0.861 10.338H6.279C9.072 10.338 10.668 11.451 10.668 13.824C10.668 15.819 9.219 16.932 8.001 17.226C7.707 17.268 7.707 17.625 8.022 17.688C9.912 18.108 11.088 19.116 11.088 21.321C11.088 23.715 9.429 25.5 6.426 25.5H0.861ZM5.397 23.085C6.825 23.085 7.518 22.224 7.518 21.006C7.518 19.683 6.825 18.948 5.397 18.948H4.2V23.085H5.397ZM5.313 16.617C6.51 16.617 7.245 15.945 7.245 14.601C7.245 13.383 6.51 12.753 5.25 12.753H4.2V16.617H5.313ZM17.9758 23.883C17.9758 23.568 17.6608 23.505 17.5348 23.799C17.0308 24.954 16.1698 25.731 14.5528 25.731C12.8728 25.731 12.0958 24.471 12.0958 22.707V14.937C12.0958 14.811 12.1798 14.727 12.3058 14.727H15.2248C15.3508 14.727 15.4348 14.811 15.4348 14.937V21.657C15.4348 22.581 15.7708 23.022 16.4638 23.022C17.1778 23.022 17.6188 22.581 17.6188 21.657V14.937C17.6188 14.811 17.7028 14.727 17.8288 14.727H20.7478C20.8738 14.727 20.9578 14.811 20.9578 14.937V25.29C20.9578 25.416 20.8738 25.5 20.7478 25.5H18.1858C18.0598 25.5 17.9758 25.416 17.9758 25.29V23.883ZM25.6141 25.29C25.6141 25.416 25.5301 25.5 25.4041 25.5H22.4851C22.3591 25.5 22.2751 25.416 22.2751 25.29V14.937C22.2751 14.811 22.3591 14.727 22.4851 14.727H25.4041C25.5301 14.727 25.6141 14.811 25.6141 14.937V25.29ZM23.9131 13.74C22.8001 13.74 22.0441 12.942 22.0441 11.934C22.0441 10.926 22.8001 10.107 23.9131 10.107C25.0051 10.107 25.7611 10.926 25.7611 11.934C25.7611 12.942 25.0051 13.74 23.9131 13.74ZM26.7883 10.548C26.7883 10.422 26.8723 10.338 26.9983 10.338H29.9173C30.0433 10.338 30.1273 10.422 30.1273 10.548V22.056C30.1273 22.749 30.2533 23.085 30.8203 23.085C31.0093 23.085 31.1983 23.043 31.3663 23.001C31.5133 22.959 31.6183 22.959 31.6183 23.127V25.059C31.6183 25.164 31.5763 25.269 31.4923 25.311C30.9673 25.521 30.2953 25.71 29.5813 25.71C27.7123 25.71 26.7883 24.639 26.7883 22.476V10.548ZM32.4237 14.727C32.8227 14.727 32.9277 14.538 32.9697 14.055L33.1167 12.039C33.1167 11.913 33.2217 11.829 33.3477 11.829H35.8887C36.0147 11.829 36.0987 11.913 36.0987 12.039V14.517C36.0987 14.643 36.1827 14.727 36.3087 14.727H38.2827C38.4087 14.727 38.4927 14.811 38.4927 14.937V16.659C38.4927 16.785 38.4087 16.869 38.2827 16.869H36.0777V22.056C36.0777 22.875 36.5397 23.085 37.0647 23.085C37.4847 23.085 37.9467 22.938 38.3247 22.707C38.4717 22.623 38.5767 22.665 38.5767 22.833V24.828C38.5767 24.933 38.5347 25.017 38.4507 25.08C37.8417 25.458 36.9807 25.71 36.0357 25.71C34.2927 25.71 32.7387 24.912 32.7387 22.476V16.869H31.8567C31.7307 16.869 31.6467 16.785 31.6467 16.659V14.937C31.6467 14.811 31.7307 14.727 31.8567 14.727H32.4237ZM51.3808 14.727C51.5068 14.727 51.5908 14.79 51.6118 14.916L52.3888 19.851L52.5778 21.174C52.6198 21.468 52.9558 21.468 52.9768 21.174C53.0398 20.712 53.0818 20.271 53.1658 19.83L53.8798 14.916C53.9008 14.79 53.9848 14.727 54.1108 14.727H56.6728C56.8198 14.727 56.8828 14.811 56.8618 14.958L54.6778 25.311C54.6568 25.437 54.5728 25.5 54.4468 25.5H51.3178C51.1918 25.5 51.1078 25.437 51.0868 25.311L50.1208 20.082L49.8898 18.633C49.8688 18.444 49.6588 18.444 49.6378 18.633L49.4068 20.103L48.5458 25.311C48.5248 25.437 48.4408 25.5 48.3148 25.5H45.2068C45.0808 25.5 44.9968 25.437 44.9758 25.311L42.8128 14.958C42.7918 14.811 42.8548 14.727 43.0018 14.727H45.9628C46.0888 14.727 46.1728 14.79 46.1938 14.916L46.9288 19.83C47.0128 20.271 47.0758 20.754 47.1388 21.195C47.2018 21.51 47.4748 21.531 47.5378 21.195L47.7478 19.872L48.6088 14.916C48.6298 14.79 48.7138 14.727 48.8398 14.727H51.3808ZM61.1582 25.29C61.1582 25.416 61.0742 25.5 60.9482 25.5H58.0292C57.9032 25.5 57.8192 25.416 57.8192 25.29V14.937C57.8192 14.811 57.9032 14.727 58.0292 14.727H60.9482C61.0742 14.727 61.1582 14.811 61.1582 14.937V25.29ZM59.4572 13.74C58.3442 13.74 57.5882 12.942 57.5882 11.934C57.5882 10.926 58.3442 10.107 59.4572 10.107C60.5492 10.107 61.3052 10.926 61.3052 11.934C61.3052 12.942 60.5492 13.74 59.4572 13.74ZM62.8154 14.727C63.2144 14.727 63.3194 14.538 63.3614 14.055L63.5084 12.039C63.5084 11.913 63.6134 11.829 63.7394 11.829H66.2804C66.4064 11.829 66.4904 11.913 66.4904 12.039V14.517C66.4904 14.643 66.5744 14.727 66.7004 14.727H68.6744C68.8004 14.727 68.8844 14.811 68.8844 14.937V16.659C68.8844 16.785 68.8004 16.869 68.6744 16.869H66.4694V22.056C66.4694 22.875 66.9314 23.085 67.4564 23.085C67.8764 23.085 68.3384 22.938 68.7164 22.707C68.8634 22.623 68.9684 22.665 68.9684 22.833V24.828C68.9684 24.933 68.9264 25.017 68.8424 25.08C68.2334 25.458 67.3724 25.71 66.4274 25.71C64.6844 25.71 63.1304 24.912 63.1304 22.476V16.869H62.2484C62.1224 16.869 62.0384 16.785 62.0384 16.659V14.937C62.0384 14.811 62.1224 14.727 62.2484 14.727H62.8154ZM73.4298 16.323C73.4298 16.638 73.7868 16.68 73.9128 16.407C74.3748 15.315 75.1308 14.496 76.6008 14.496C78.2178 14.496 78.9528 15.609 78.9528 17.373V25.29C78.9528 25.416 78.8688 25.5 78.7428 25.5H75.8238C75.6978 25.5 75.6138 25.416 75.6138 25.29V18.633C75.6138 17.709 75.2778 17.268 74.5848 17.268C73.8708 17.268 73.4298 17.709 73.4298 18.633V25.29C73.4298 25.416 73.3458 25.5 73.2198 25.5H70.3008C70.1748 25.5 70.0908 25.416 70.0908 25.29V10.548C70.0908 10.422 70.1748 10.338 70.3008 10.338H73.2198C73.3458 10.338 73.4298 10.422 73.4298 10.548V16.323Z' fill='%231E1E1E'/%3E%3Cpath d='M100.132 16.3203C105.58 17.3761 107.272 22.4211 107.318 27.4961C107.318 27.6101 107.226 27.7041 107.112 27.7041H100.252C100.138 27.7041 100.046 27.6121 100.046 27.5001C100.026 23.5629 99.3877 20.0896 95.4865 19.9396C95.3705 19.9356 95.2725 20.0276 95.2725 20.1456V27.5001C95.2725 27.6141 95.1806 27.7061 95.0666 27.7061H88.206C88.092 27.7061 88 27.6141 88 27.5001V8.75585C88 8.64187 88.092 8.54989 88.206 8.54989H95.0686C95.1826 8.54989 95.2745 8.64187 95.2745 8.75585V15.7764C95.2745 15.8804 95.3585 15.9644 95.4625 15.9644C95.5445 15.9644 95.6185 15.9104 95.6425 15.8324C97.4081 10.0416 100.709 8.58588 106.07 8.55189C106.184 8.55189 106.276 8.64387 106.276 8.75785V15.7604C106.276 15.8744 106.184 15.9664 106.07 15.9664H100.166C100.066 15.9664 99.9856 16.0464 99.9856 16.1464C99.9856 16.2304 100.048 16.3043 100.132 16.3203ZM118.918 20.7095V16.1704C118.918 16.0564 119.01 15.9644 119.124 15.9644H124.173C124.273 15.9644 124.353 15.8844 124.353 15.7844C124.353 15.6985 124.291 15.6245 124.207 15.6085C120.256 14.8246 118.432 12.5511 118.37 8.75585C118.368 8.64387 118.458 8.54989 118.572 8.54989H125.986C126.1 8.54989 126.192 8.64187 126.192 8.75585V11.9532C126.192 12.0672 126.284 12.1592 126.398 12.1592H130.649C130.763 12.1592 130.855 12.2511 130.855 12.3651V15.7624C130.855 15.8764 130.763 15.9684 130.649 15.9684H126.398C126.284 15.9684 126.192 16.0604 126.192 16.1744V19.8356C126.192 21.1294 126.986 21.5553 128.04 21.5553C129.692 21.5553 131.323 20.8114 131.977 20.4735C132.113 20.4035 132.277 20.5015 132.277 20.6555V26.3543C132.277 26.5063 132.193 26.6463 132.059 26.7183C131.413 27.0582 129.418 28 127.136 28C122.435 27.996 118.918 26.0824 118.918 20.7095ZM109.266 27.4981V16.1704C109.266 16.0564 109.358 15.9644 109.472 15.9644H116.334C116.448 15.9644 116.54 16.0564 116.54 16.1704V27.4981C116.54 27.6121 116.448 27.7041 116.334 27.7041H109.472C109.358 27.7021 109.266 27.6101 109.266 27.4981ZM108.876 11.4913C108.876 13.4189 110.238 14.9826 112.853 14.9826C115.469 14.9826 116.83 13.4189 116.83 11.4913C116.83 9.56369 115.471 8 112.853 8C110.238 8 108.876 9.56369 108.876 11.4913Z' fill='%231E1E1E'/%3E%3C/svg%3E");}.formkit-form[data-uid="67123c38b0"] .formkit-powered-by-convertkit:hover,.formkit-form[data-uid="67123c38b0"] .formkit-powered-by-convertkit:focus{background-color:#ffffff;-webkit-transform:scale(1.025) perspective(1px);-ms-transform:scale(1.025) perspective(1px);transform:scale(1.025) perspective(1px);opacity:1;}.formkit-form[data-uid="67123c38b0"] .formkit-powered-by-convertkit[data-variant="dark"],.formkit-form[data-uid="67123c38b0"] .formkit-powered-by-convertkit[data-variant="light"]{background-color:transparent;border-color:transparent;width:133px;}.formkit-form[data-uid="67123c38b0"] .formkit-powered-by-convertkit[data-variant="light"]{color:#ffffff;background-image:url("data:image/svg+xml;charset=utf8,%3Csvg width='133' height='36' viewBox='0 0 133 36' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0.861 25.5C0.735 25.5 0.651 25.416 0.651 25.29V10.548C0.651 10.422 0.735 10.338 0.861 10.338H6.279C9.072 10.338 10.668 11.451 10.668 13.824C10.668 15.819 9.219 16.932 8.001 17.226C7.707 17.268 7.707 17.625 8.022 17.688C9.912 18.108 11.088 19.116 11.088 21.321C11.088 23.715 9.429 25.5 6.426 25.5H0.861ZM5.397 23.085C6.825 23.085 7.518 22.224 7.518 21.006C7.518 19.683 6.825 18.948 5.397 18.948H4.2V23.085H5.397ZM5.313 16.617C6.51 16.617 7.245 15.945 7.245 14.601C7.245 13.383 6.51 12.753 5.25 12.753H4.2V16.617H5.313ZM17.9758 23.883C17.9758 23.568 17.6608 23.505 17.5348 23.799C17.0308 24.954 16.1698 25.731 14.5528 25.731C12.8728 25.731 12.0958 24.471 12.0958 22.707V14.937C12.0958 14.811 12.1798 14.727 12.3058 14.727H15.2248C15.3508 14.727 15.4348 14.811 15.4348 14.937V21.657C15.4348 22.581 15.7708 23.022 16.4638 23.022C17.1778 23.022 17.6188 22.581 17.6188 21.657V14.937C17.6188 14.811 17.7028 14.727 17.8288 14.727H20.7478C20.8738 14.727 20.9578 14.811 20.9578 14.937V25.29C20.9578 25.416 20.8738 25.5 20.7478 25.5H18.1858C18.0598 25.5 17.9758 25.416 17.9758 25.29V23.883ZM25.6141 25.29C25.6141 25.416 25.5301 25.5 25.4041 25.5H22.4851C22.3591 25.5 22.2751 25.416 22.2751 25.29V14.937C22.2751 14.811 22.3591 14.727 22.4851 14.727H25.4041C25.5301 14.727 25.6141 14.811 25.6141 14.937V25.29ZM23.9131 13.74C22.8001 13.74 22.0441 12.942 22.0441 11.934C22.0441 10.926 22.8001 10.107 23.9131 10.107C25.0051 10.107 25.7611 10.926 25.7611 11.934C25.7611 12.942 25.0051 13.74 23.9131 13.74ZM26.7883 10.548C26.7883 10.422 26.8723 10.338 26.9983 10.338H29.9173C30.0433 10.338 30.1273 10.422 30.1273 10.548V22.056C30.1273 22.749 30.2533 23.085 30.8203 23.085C31.0093 23.085 31.1983 23.043 31.3663 23.001C31.5133 22.959 31.6183 22.959 31.6183 23.127V25.059C31.6183 25.164 31.5763 25.269 31.4923 25.311C30.9673 25.521 30.2953 25.71 29.5813 25.71C27.7123 25.71 26.7883 24.639 26.7883 22.476V10.548ZM32.4237 14.727C32.8227 14.727 32.9277 14.538 32.9697 14.055L33.1167 12.039C33.1167 11.913 33.2217 11.829 33.3477 11.829H35.8887C36.0147 11.829 36.0987 11.913 36.0987 12.039V14.517C36.0987 14.643 36.1827 14.727 36.3087 14.727H38.2827C38.4087 14.727 38.4927 14.811 38.4927 14.937V16.659C38.4927 16.785 38.4087 16.869 38.2827 16.869H36.0777V22.056C36.0777 22.875 36.5397 23.085 37.0647 23.085C37.4847 23.085 37.9467 22.938 38.3247 22.707C38.4717 22.623 38.5767 22.665 38.5767 22.833V24.828C38.5767 24.933 38.5347 25.017 38.4507 25.08C37.8417 25.458 36.9807 25.71 36.0357 25.71C34.2927 25.71 32.7387 24.912 32.7387 22.476V16.869H31.8567C31.7307 16.869 31.6467 16.785 31.6467 16.659V14.937C31.6467 14.811 31.7307 14.727 31.8567 14.727H32.4237ZM51.3808 14.727C51.5068 14.727 51.5908 14.79 51.6118 14.916L52.3888 19.851L52.5778 21.174C52.6198 21.468 52.9558 21.468 52.9768 21.174C53.0398 20.712 53.0818 20.271 53.1658 19.83L53.8798 14.916C53.9008 14.79 53.9848 14.727 54.1108 14.727H56.6728C56.8198 14.727 56.8828 14.811 56.8618 14.958L54.6778 25.311C54.6568 25.437 54.5728 25.5 54.4468 25.5H51.3178C51.1918 25.5 51.1078 25.437 51.0868 25.311L50.1208 20.082L49.8898 18.633C49.8688 18.444 49.6588 18.444 49.6378 18.633L49.4068 20.103L48.5458 25.311C48.5248 25.437 48.4408 25.5 48.3148 25.5H45.2068C45.0808 25.5 44.9968 25.437 44.9758 25.311L42.8128 14.958C42.7918 14.811 42.8548 14.727 43.0018 14.727H45.9628C46.0888 14.727 46.1728 14.79 46.1938 14.916L46.9288 19.83C47.0128 20.271 47.0758 20.754 47.1388 21.195C47.2018 21.51 47.4748 21.531 47.5378 21.195L47.7478 19.872L48.6088 14.916C48.6298 14.79 48.7138 14.727 48.8398 14.727H51.3808ZM61.1582 25.29C61.1582 25.416 61.0742 25.5 60.9482 25.5H58.0292C57.9032 25.5 57.8192 25.416 57.8192 25.29V14.937C57.8192 14.811 57.9032 14.727 58.0292 14.727H60.9482C61.0742 14.727 61.1582 14.811 61.1582 14.937V25.29ZM59.4572 13.74C58.3442 13.74 57.5882 12.942 57.5882 11.934C57.5882 10.926 58.3442 10.107 59.4572 10.107C60.5492 10.107 61.3052 10.926 61.3052 11.934C61.3052 12.942 60.5492 13.74 59.4572 13.74ZM62.8154 14.727C63.2144 14.727 63.3194 14.538 63.3614 14.055L63.5084 12.039C63.5084 11.913 63.6134 11.829 63.7394 11.829H66.2804C66.4064 11.829 66.4904 11.913 66.4904 12.039V14.517C66.4904 14.643 66.5744 14.727 66.7004 14.727H68.6744C68.8004 14.727 68.8844 14.811 68.8844 14.937V16.659C68.8844 16.785 68.8004 16.869 68.6744 16.869H66.4694V22.056C66.4694 22.875 66.9314 23.085 67.4564 23.085C67.8764 23.085 68.3384 22.938 68.7164 22.707C68.8634 22.623 68.9684 22.665 68.9684 22.833V24.828C68.9684 24.933 68.9264 25.017 68.8424 25.08C68.2334 25.458 67.3724 25.71 66.4274 25.71C64.6844 25.71 63.1304 24.912 63.1304 22.476V16.869H62.2484C62.1224 16.869 62.0384 16.785 62.0384 16.659V14.937C62.0384 14.811 62.1224 14.727 62.2484 14.727H62.8154ZM73.4298 16.323C73.4298 16.638 73.7868 16.68 73.9128 16.407C74.3748 15.315 75.1308 14.496 76.6008 14.496C78.2178 14.496 78.9528 15.609 78.9528 17.373V25.29C78.9528 25.416 78.8688 25.5 78.7428 25.5H75.8238C75.6978 25.5 75.6138 25.416 75.6138 25.29V18.633C75.6138 17.709 75.2778 17.268 74.5848 17.268C73.8708 17.268 73.4298 17.709 73.4298 18.633V25.29C73.4298 25.416 73.3458 25.5 73.2198 25.5H70.3008C70.1748 25.5 70.0908 25.416 70.0908 25.29V10.548C70.0908 10.422 70.1748 10.338 70.3008 10.338H73.2198C73.3458 10.338 73.4298 10.422 73.4298 10.548V16.323Z' fill='white'/%3E%3Cpath d='M100.132 16.3203C105.58 17.3761 107.272 22.4211 107.318 27.4961C107.318 27.6101 107.226 27.7041 107.112 27.7041H100.252C100.138 27.7041 100.046 27.6121 100.046 27.5001C100.026 23.5629 99.3877 20.0896 95.4865 19.9396C95.3705 19.9356 95.2725 20.0276 95.2725 20.1456V27.5001C95.2725 27.6141 95.1806 27.7061 95.0666 27.7061H88.206C88.092 27.7061 88 27.6141 88 27.5001V8.75585C88 8.64187 88.092 8.54989 88.206 8.54989H95.0686C95.1826 8.54989 95.2745 8.64187 95.2745 8.75585V15.7764C95.2745 15.8804 95.3585 15.9644 95.4625 15.9644C95.5445 15.9644 95.6185 15.9104 95.6425 15.8324C97.4081 10.0416 100.709 8.58588 106.07 8.55189C106.184 8.55189 106.276 8.64387 106.276 8.75785V15.7604C106.276 15.8744 106.184 15.9664 106.07 15.9664H100.166C100.066 15.9664 99.9856 16.0464 99.9856 16.1464C99.9856 16.2304 100.048 16.3043 100.132 16.3203ZM118.918 20.7095V16.1704C118.918 16.0564 119.01 15.9644 119.124 15.9644H124.173C124.273 15.9644 124.353 15.8844 124.353 15.7844C124.353 15.6985 124.291 15.6245 124.207 15.6085C120.256 14.8246 118.432 12.5511 118.37 8.75585C118.368 8.64387 118.458 8.54989 118.572 8.54989H125.986C126.1 8.54989 126.192 8.64187 126.192 8.75585V11.9532C126.192 12.0672 126.284 12.1592 126.398 12.1592H130.649C130.763 12.1592 130.855 12.2511 130.855 12.3651V15.7624C130.855 15.8764 130.763 15.9684 130.649 15.9684H126.398C126.284 15.9684 126.192 16.0604 126.192 16.1744V19.8356C126.192 21.1294 126.986 21.5553 128.04 21.5553C129.692 21.5553 131.323 20.8114 131.977 20.4735C132.113 20.4035 132.277 20.5015 132.277 20.6555V26.3543C132.277 26.5063 132.193 26.6463 132.059 26.7183C131.413 27.0582 129.418 28 127.136 28C122.435 27.996 118.918 26.0824 118.918 20.7095ZM109.266 27.4981V16.1704C109.266 16.0564 109.358 15.9644 109.472 15.9644H116.334C116.448 15.9644 116.54 16.0564 116.54 16.1704V27.4981C116.54 27.6121 116.448 27.7041 116.334 27.7041H109.472C109.358 27.7021 109.266 27.6101 109.266 27.4981ZM108.876 11.4913C108.876 13.4189 110.238 14.9826 112.853 14.9826C115.469 14.9826 116.83 13.4189 116.83 11.4913C116.83 9.56369 115.471 8 112.853 8C110.238 8 108.876 9.56369 108.876 11.4913Z' fill='white'/%3E%3C/svg%3E");}@-webkit-keyframes formkit-bouncedelay-formkit-form-data-uid-67123c38b0-{0%,80%,100%{-webkit-transform:scale(0);-ms-transform:scale(0);transform:scale(0);}40%{-webkit-transform:scale(1);-ms-transform:scale(1);transform:scale(1);}}@keyframes formkit-bouncedelay-formkit-form-data-uid-67123c38b0-{0%,80%,100%{-webkit-transform:scale(0);-ms-transform:scale(0);transform:scale(0);}40%{-webkit-transform:scale(1);-ms-transform:scale(1);transform:scale(1);}}.formkit-form[data-uid="67123c38b0"] blockquote{padding:10px 20px;margin:0 0 20px;border-left:5px solid #e1e1e1;}.formkit-form[data-uid="67123c38b0"] .seva-custom-content{padding:15px;font-size:16px;color:#fff;mix-blend-mode:difference;}.formkit-form[data-uid="67123c38b0"] .formkit-modal.guard{max-width:420px;width:100%;} .formkit-form[data-uid="67123c38b0"]{border:1px solid #e3e3e3;max-width:700px;position:relative;overflow:hidden;}.formkit-form[data-uid="67123c38b0"] .formkit-background{width:100%;height:100%;position:absolute;top:0;left:0;background-size:cover;background-position:center;opacity:0.3;}.formkit-form[data-uid="67123c38b0"] [data-style="minimal"]{padding:20px;width:100%;position:relative;}.formkit-form[data-uid="67123c38b0"] .formkit-header{margin:0 0 27px 0;text-align:center;}.formkit-form[data-uid="67123c38b0"] .formkit-subheader{margin:18px 0;text-align:center;}.formkit-form[data-uid="67123c38b0"] .formkit-guarantee{font-size:13px;margin:10px 0 15px 0;text-align:center;}.formkit-form[data-uid="67123c38b0"] .formkit-guarantee > p{margin:0;}.formkit-form[data-uid="67123c38b0"] .formkit-powered-by-convertkit-container{margin-bottom:0;}.formkit-form[data-uid="67123c38b0"] .formkit-fields{display:-webkit-box;display:-webkit-flex;display:-ms-flexbox;display:flex;-webkit-flex-wrap:wrap;-ms-flex-wrap:wrap;flex-wrap:wrap;margin:25px auto 0 auto;}.formkit-form[data-uid="67123c38b0"] .formkit-field{min-width:220px;}.formkit-form[data-uid="67123c38b0"] .formkit-field,.formkit-form[data-uid="67123c38b0"] .formkit-submit{margin:0 0 15px 0;-webkit-flex:1 0 100%;-ms-flex:1 0 100%;flex:1 0 100%;}.formkit-form[data-uid="67123c38b0"][min-width~="600"] [data-style="minimal"]{padding:40px;}.formkit-form[data-uid="67123c38b0"][min-width~="600"] .formkit-fields[data-stacked="false"]{margin-left:-5px;margin-right:-5px;}.formkit-form[data-uid="67123c38b0"][min-width~="600"] .formkit-fields[data-stacked="false"] .formkit-field,.formkit-form[data-uid="67123c38b0"][min-width~="600"] .formkit-fields[data-stacked="false"] .formkit-submit{margin:0 5px 15px 5px;}.formkit-form[data-uid="67123c38b0"][min-width~="600"] .formkit-fields[data-stacked="false"] .formkit-field{-webkit-flex:100 1 auto;-ms-flex:100 1 auto;flex:100 1 auto;}.formkit-form[data-uid="67123c38b0"][min-width~="600"] .formkit-fields[data-stacked="false"] .formkit-submit{-webkit-flex:1 1 auto;-ms-flex:1 1 auto;flex:1 1 auto;} </style></form>
+    </div>
+    <button type="button" class="modal-skip" id="modal-skip">No thanks — take me to the guide</button>
+  </div>
+</div>
+
+<div class="sr-only" role="status" aria-live="polite" id="copy-status"></div>
+
+<script>
+(function () {
+  'use strict';
+
+  var statusRegion = document.getElementById('copy-status');
+  var COPIED_MS = 2400;
+
+  function showFallback(panelId, message) {
+    var box = document.getElementById('fallback-' + panelId);
+    if (box) {
+      box.textContent = message;
+      box.classList.add('show');
+    }
+  }
+
+  function selectRegion(el) {
+    var range = document.createRange();
+    range.selectNodeContents(el);
+    var sel = window.getSelection();
+    sel.removeAllRanges();
+    sel.addRange(range);
+  }
+
+  function legacyCopy(text) {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.top = '-1000px';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    ta.setSelectionRange(0, text.length);
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+
+  function flashButton(btn, label) {
+    var original = btn.innerHTML;
+    btn.classList.add('btn-copied');
+    btn.innerHTML = 'Copied ✓';
+    setTimeout(function () {
+      btn.classList.remove('btn-copied');
+      btn.innerHTML = original;
+    }, COPIED_MS);
+  }
+
+  function handleCopy(btn) {
+    var panelId = btn.getAttribute('data-copy');
+    var name = btn.getAttribute('data-name') || 'text';
+    var region = document.getElementById(panelId);
+    if (!region) { return; }
+    var text = region.textContent;
+
+    var fallbackBox = document.getElementById('fallback-' + panelId);
+    if (fallbackBox) { fallbackBox.classList.remove('show'); }
+
+    var succeeded = function () {
+      flashButton(btn);
+      statusRegion.textContent = name.charAt(0).toUpperCase() + name.slice(1) + ' copied to clipboard.';
+    };
+
+    var failed = function () {
+      selectRegion(region);
+      var msg = 'Automatic copy isn’t available in this browser. The text is now selected — press Command-C (Mac) or Ctrl-C (Windows) to copy it.';
+      showFallback(panelId, msg);
+      statusRegion.textContent = 'Automatic copy failed. ' + msg;
+    };
+
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(succeeded, function () {
+        if (legacyCopy(text)) { succeeded(); } else { failed(); }
+      });
+    } else if (legacyCopy(text)) {
+      succeeded();
+    } else {
+      failed();
+    }
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll('[data-copy]'), function (btn) {
+    btn.addEventListener('click', function () { handleCopy(btn); });
+  });
+
+  /* ═══ SUBSCRIBE MODAL ═══
+     Shows once per visitor while the Kit form embed is active.
+     - Successful signup (detected via Kit's success element): never shown again.
+     - Dismissed (X, Escape, overlay click, skip link): shown again after 7 days.
+     - No Kit embed present: modal stays completely inactive. */
+  (function () {
+    'use strict';
+
+    var overlay = document.getElementById('subscribe-modal');
+    var dialog = document.getElementById('subscribe-dialog');
+    var embedHost = document.getElementById('kit-embed');
+    var closeButton = document.getElementById('modal-close');
+    var skipButton = document.getElementById('modal-skip');
+    var STATE_KEY = 'lsbKitModal';
+    var DISMISS_COOLDOWN_MS = 7 * 24 * 60 * 60 * 1000;
+    var lastFocused = null;
+
+    function embedActive() {
+      return !!embedHost.querySelector('script');
+    }
+
+    function readState() {
+      try { return JSON.parse(localStorage.getItem(STATE_KEY) || 'null'); }
+      catch (err) { return null; }
+    }
+
+    function remember(action) {
+      try { localStorage.setItem(STATE_KEY, JSON.stringify({ a: action, t: Date.now() })); }
+      catch (err) { /* private browsing — modal just re-shows next visit */ }
+    }
+
+    function shouldShow() {
+      if (!embedActive()) { return false; }
+      var s = readState();
+      if (!s) { return true; }
+      if (s.a === 'subscribed') { return false; }
+      if (s.a === 'dismissed') { return (Date.now() - s.t) > DISMISS_COOLDOWN_MS; }
+      return true;
+    }
+
+    function focusables() {
+      var nodes = dialog.querySelectorAll('button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])');
+      return Array.prototype.filter.call(nodes, function (n) {
+        return n.offsetParent !== null;
+      });
+    }
+
+    function onKeydown(e) {
+      if (e.key === 'Escape') {
+        e.preventDefault();
+        closeModal('dismissed');
+        return;
+      }
+      if (e.key === 'Tab') {
+        var list = focusables();
+        if (list.length === 0) { e.preventDefault(); return; }
+        var first = list[0];
+        var last = list[list.length - 1];
+        if (e.shiftKey && document.activeElement === first) {
+          e.preventDefault();
+          last.focus();
+        } else if (!e.shiftKey && document.activeElement === last) {
+          e.preventDefault();
+          first.focus();
+        }
+      }
+    }
+
+    function openModal() {
+      lastFocused = document.activeElement;
+      overlay.classList.add('open');
+      document.body.style.overflow = 'hidden';
+      document.addEventListener('keydown', onKeydown);
+      dialog.focus({ preventScroll: true });
+      // Move focus into the form once Kit has rendered it.
+      setTimeout(function () {
+        var input = dialog.querySelector('input');
+        if (input && overlay.classList.contains('open')) { input.focus({ preventScroll: true }); }
+      }, 700);
+    }
+
+    function closeModal(action) {
+      overlay.classList.remove('open');
+      document.body.style.overflow = '';
+      document.removeEventListener('keydown', onKeydown);
+      if (action) { remember(action); }
+      if (lastFocused && typeof lastFocused.focus === 'function') {
+        lastFocused.focus({ preventScroll: true });
+      }
+    }
+
+    overlay.addEventListener('click', function (e) {
+      if (e.target === overlay) { closeModal('dismissed'); }
+    });
+    closeButton.addEventListener('click', function () { closeModal('dismissed'); });
+    skipButton.addEventListener('click', function () { closeModal('dismissed'); });
+
+    // Watch for Kit's success state; if it appears, remember the subscription
+    // and close the modal shortly after. Best-effort: class names vary across
+    // Kit form versions, so several markers are checked.
+    if (embedActive()) {
+      var observer = new MutationObserver(function () {
+        var success = dialog.querySelector(
+          '[data-element="success"], .formkit-success, .formkit-alert-success, [class*="success"]'
+        );
+        if (success && success.offsetParent !== null) {
+          remember('subscribed');
+          observer.disconnect();
+          setTimeout(function () {
+            if (overlay.classList.contains('open')) { closeModal(null); }
+          }, 1400);
+        }
+      });
+      observer.observe(embedHost, { childList: true, subtree: true });
+    }
+
+    if (shouldShow()) {
+      setTimeout(openModal, 600);
+    }
+  })();
+
+  /* Download the context template as a .txt file, generated locally from the
+     same text shown on the page. Nothing is sent to a server. */
+  var downloadBtn = document.getElementById('download-template');
+  var templateRegion = document.getElementById('template-text');
+  if (downloadBtn && templateRegion) {
+    downloadBtn.addEventListener('click', function () {
+      var blob = new Blob([templateRegion.textContent + '\n'], { type: 'text/plain;charset=utf-8' });
+      var url = URL.createObjectURL(blob);
+      var a = document.createElement('a');
+      a.href = url;
+      a.download = 'my-linkedin-context-template.txt';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+      statusRegion.textContent = 'Template file downloaded.';
+    });
+  }
+})();
+</script>
+
+</body>
+</html>
