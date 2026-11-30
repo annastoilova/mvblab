@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The 5-Second Profile | Anna Stoilova</title>
+<meta name="description" content="Make your LinkedIn say what you do, without bragging. Five short steps, about 25 minutes: one clear sentence, a new headline, your About opening and one next step for visitors.">
+<link rel="canonical" href="https://mvblab.com/5-second-profile/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The 5-Second Profile | Anna Stoilova">
+<meta property="og:description" content="Make your LinkedIn say what you do, without bragging. A 25-minute guide in 5 short steps.">
+<meta property="og:url" content="https://mvblab.com/5-second-profile/">
+<meta property="og:image" content="https://mvblab.com/5-second-profile/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The 5-Second Profile | Anna Stoilova">
+<meta name="twitter:description" content="Make your LinkedIn say what you do, without bragging. A 25-minute guide in 5 short steps.">
+<meta name="twitter:image" content="https://mvblab.com/5-second-profile/assets/og.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231A1A1A'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Arial' font-weight='800' font-size='17' fill='%23FFD166'%3E5%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<style>
+  :root { --ink:#1A1A1A; --soft:#5E5C56; --paper:#FAFAF5; --line:#E4E2DA; --gold:#FFD166; --gold-soft:#FFF3CF; --blue:#2015D4; --blue-soft:#E9E8FF; --coral:#FF5C35; --head:'Plus Jakarta Sans',sans-serif; --body:'DM Sans',sans-serif; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:var(--body); color:var(--ink); background:var(--paper); font-size:17px; line-height:1.55; -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:980px; margin:0 auto; padding:0 24px; }
+  button, input, textarea { font:inherit; color:inherit; }
+  button { cursor:pointer; }
+  :focus-visible { outline:3px solid var(--blue); outline-offset:3px; border-radius:6px; }
+  a { color:var(--blue); font-weight:700; }
+
+  /* hero */
+  .hero { background:var(--ink); color:var(--paper); padding:22px 0 40px; }
+  .bar { display:flex; justify-content:space-between; gap:12px; font-family:var(--head); font-weight:800; font-size:15px; margin-bottom:34px; }
+  .bar span:last-child { color:var(--gold); font-size:12px; letter-spacing:.16em; text-transform:uppercase; font-weight:700; text-align:right; }
+  .hero h1 { font-family:var(--head); font-weight:800; font-size:clamp(2.6rem,7vw,4.4rem); line-height:.95; letter-spacing:-.04em; }
+  .hero h1 em { font-style:normal; color:var(--gold); }
+  .hero .sub { font-family:var(--head); font-weight:600; font-size:clamp(1.1rem,2.4vw,1.4rem); margin-top:14px; color:#E9E7DF; }
+  .hero .sub span { background:var(--gold); color:var(--ink); padding:0 6px; border-radius:4px; }
+  .hero .q { margin-top:20px; color:#CFCDC4; }
+  .hero .q b { color:var(--paper); font-family:var(--head); }
+  .hero .row { display:flex; gap:12px 18px; flex-wrap:wrap; margin-top:22px; align-items:center; }
+  .pdf { color:var(--paper); border:1px solid rgba(250,250,245,.35); border-radius:10px; padding:10px 16px; font-family:var(--head); font-weight:700; font-size:14px; text-decoration:none; }
+  .meta { color:#A9A79E; font-size:14px; }
+
+  /* stepper */
+  .stepper { position:sticky; top:0; z-index:5; background:rgba(250,250,245,.96); backdrop-filter:blur(6px); border-bottom:1px solid var(--line); }
+  .tabs { display:grid; grid-template-columns:repeat(6,1fr); gap:6px; padding-top:14px; padding-bottom:12px; }
+  .tab { border:0; background:transparent; text-align:left; color:var(--soft); min-width:0; }
+  .tab .track { height:6px; border-radius:4px; background:var(--line); margin-bottom:8px; position:relative; }
+  .tab.ok .track { background:var(--ink); }
+  .tab.on .track { background:var(--blue); }
+  .tab b { font-family:var(--head); font-weight:800; font-size:13px; display:block; }
+  .tab.on b { color:var(--blue); }
+  .tab span { font-size:13px; display:block; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+
+  /* step layout */
+  .step { display:none; padding:44px 0 20px; }
+  .step.on { display:block; animation:in .25s ease; }
+  @keyframes in { from { opacity:0; transform:translateY(6px); } to { opacity:1; transform:none; } }
+  .head { display:grid; grid-template-columns:1fr 210px; gap:40px; align-items:start; }
+  .num { font-family:var(--head); font-weight:800; font-size:84px; line-height:.8; color:var(--blue); letter-spacing:-.05em; }
+  h2 { font-family:var(--head); font-weight:800; font-size:clamp(1.8rem,4vw,2.6rem); line-height:1.05; letter-spacing:-.02em; margin:14px 0 10px; }
+  .one { font-size:19px; color:var(--soft); }
+  .one b { color:var(--ink); }
+  .chip { display:inline-block; margin-top:14px; font-family:var(--head); font-weight:800; font-size:11px; letter-spacing:.12em; text-transform:uppercase; background:var(--ink); color:var(--paper); padding:4px 10px; border-radius:99px; }
+  .chip.gold { background:var(--gold); color:var(--ink); margin-top:0; }
+  h3 { font-family:var(--head); font-weight:800; font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--soft); margin:34px 0 12px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:14px; padding:16px 18px; }
+  .card small, .lab { display:block; font-family:var(--head); font-weight:800; font-size:11px; letter-spacing:.12em; text-transform:uppercase; color:var(--soft); margin-bottom:10px; }
+  .grid2 { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+  .grid3 { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; }
+  .grid4 { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; }
+  .cap { font-size:14px; color:var(--soft); font-style:italic; margin-top:8px; }
+  .block { display:inline-block; font-family:var(--head); font-weight:800; font-size:15px; padding:7px 11px; border-radius:9px; margin:0 3px 6px 0; }
+  .b1 { background:var(--gold); } .b2 { background:var(--blue); color:#fff; } .b3 { background:var(--ink); color:#fff; }
+  .sep { font-weight:800; color:var(--soft); margin:0 3px; }
+  .field { width:100%; border:0; border-bottom:2px dashed #B9B6AB; background:transparent; padding:8px 0; font-size:17px; outline:none; resize:none; }
+  .field:focus { border-bottom-color:var(--blue); }
+
+  /* phone */
+  .phone { background:#fff; border:8px solid var(--ink); border-radius:28px; overflow:hidden; box-shadow:0 14px 34px rgba(0,0,0,.15); position:relative; }
+  .ph-banner { height:50px; background:linear-gradient(120deg,#C9C6BB,#E4E2DA); position:relative; }
+  .ph-avatar { width:46px; height:46px; border-radius:50%; background:radial-gradient(circle at 50% 40%,#FFD166 0 26%,transparent 27%),radial-gradient(ellipse at 50% 105%,#FFD166 0 48%,transparent 49%),#3A3A3A; border:3px solid #fff; position:absolute; left:12px; top:24px; }
+  .ph-body { padding:26px 12px 12px; }
+  .ph-name { height:9px; width:55%; background:var(--ink); border-radius:6px; }
+  .z { border-radius:8px; padding:5px; margin:6px -5px 0; position:relative; transition:background .25s; }
+  .z i { display:block; height:6px; background:#CFCDC4; border-radius:6px; transition:background .25s; }
+  .z i + i { margin-top:5px; }
+  .lbl { font-family:var(--head); font-weight:800; font-size:9px; letter-spacing:.12em; text-transform:uppercase; color:#A4A196; margin:9px 0 2px; }
+  .feat { display:grid; grid-template-columns:1fr 1fr 1fr; gap:5px; }
+  .feat i { height:30px; background:#ECEAE3; border-radius:6px; margin:0 !important; }
+  .phone.p1 .ph-banner, .phone.p1 .z.headline { background:var(--gold-soft); outline:2px solid var(--gold); }
+  .phone.p3 .z.headline, .phone.p4 .z.about, .phone.p5 .z.featured { background:var(--gold-soft); outline:2px solid var(--gold); }
+  .phone.p3 .z.headline i, .phone.p4 .z.about i { background:var(--ink); }
+  .phone.p5 .z.featured i { background:var(--gold); }
+  .fixed-headline .z.headline i, .fixed-about .z.about i { background:var(--blue) !important; }
+  .fixed-featured .z.featured i { background:var(--blue) !important; }
+  .tagp { position:absolute; right:-4px; top:-11px; background:var(--blue); color:#fff; font-family:var(--head); font-weight:800; font-size:10px; border-radius:99px; padding:2px 8px; white-space:nowrap; z-index:2; }
+  .timer { position:absolute; right:-6px; top:-12px; z-index:3; background:var(--gold); color:var(--ink); font-family:var(--head); font-weight:800; font-size:14px; border-radius:99px; padding:4px 11px; transform:rotate(6deg); }
+  .phone-wrap { position:relative; }
+
+  /* step 1 */
+  .rate { display:flex; align-items:center; gap:14px; flex-wrap:wrap; }
+  .rate + .rate { margin-top:10px; }
+  .qn { width:32px; height:32px; border-radius:50%; background:var(--gold); font-family:var(--head); font-weight:800; display:inline-flex; align-items:center; justify-content:center; flex:none; }
+  .qt { font-family:var(--head); font-weight:800; font-size:18px; flex:1; min-width:200px; }
+  .pills { display:flex; gap:6px; }
+  .pill { border:1px solid var(--line); background:var(--paper); border-radius:99px; padding:6px 12px; font-size:14px; }
+  .pill[aria-pressed="true"] { background:var(--ink); color:#fff; border-color:var(--ink); }
+  .pill.v[aria-pressed="true"] { background:var(--coral); border-color:var(--coral); }
+  .icon { text-align:center; font-size:15px; font-weight:500; line-height:1.3; }
+  .icon svg { width:44px; height:44px; display:block; margin:0 auto 8px; }
+
+  /* step 2 */
+  .toggle { display:inline-flex; background:#fff; border:1px solid var(--line); border-radius:99px; padding:4px; margin-bottom:12px; }
+  .toggle button { border:0; background:transparent; border-radius:99px; padding:7px 16px; font-family:var(--head); font-weight:800; font-size:14px; color:var(--soft); }
+  .toggle button[aria-pressed="true"] { background:var(--ink); color:#fff; }
+  .slots { display:grid; grid-template-columns:auto 1fr; gap:4px 12px; align-items:end; font-family:var(--head); font-weight:800; font-size:18px; }
+  .slots .w { font-size:12px; padding:2px 8px; border-radius:6px; justify-self:start; margin-top:2px; }
+  .live { margin-top:14px; background:var(--ink); color:#F2F0E8; border-radius:12px; padding:14px 16px; font-family:var(--head); font-weight:600; font-size:17px; min-height:52px; }
+  .live mark { background:none; color:var(--gold); }
+  .ev textarea { min-height:64px; }
+  .swap { display:flex; align-items:center; gap:12px; background:#fff; border:1px solid var(--line); border-radius:12px; padding:10px 16px; }
+  .swap + .swap { margin-top:8px; }
+  .swap s { color:var(--soft); text-decoration-color:var(--coral); text-decoration-thickness:2px; flex:1; }
+  .swap .ar { font-family:var(--head); font-weight:800; color:var(--blue); }
+  .swap b { flex:1.2; font-weight:600; }
+
+  /* comment card */
+  .li { background:#fff; border:1px solid var(--line); border-radius:14px; padding:14px 18px; display:flex; gap:14px; align-items:center; }
+  .li + .li { margin-top:10px; }
+  .av { width:42px; height:42px; border-radius:50%; background:radial-gradient(circle at 50% 40%,#FFD166 0 26%,transparent 27%),radial-gradient(ellipse at 50% 105%,#FFD166 0 48%,transparent 49%),#3A3A3A; flex:none; }
+  .li .txt { min-width:0; flex:1; }
+  .li .nm { font-family:var(--head); font-weight:800; font-size:15px; }
+  .li .hl { font-size:15px; color:var(--soft); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .tag { margin-left:auto; font-family:var(--head); font-weight:800; font-size:11px; letter-spacing:.12em; text-transform:uppercase; border-radius:99px; padding:3px 10px; flex:none; }
+  .bad { opacity:.8; } .bad .tag { background:#F1D9D2; color:#B23A1C; }
+  .good { border-color:var(--blue) !important; box-shadow:0 0 0 3px var(--blue-soft); }
+  .good .hl { color:var(--ink); font-weight:500; }
+  .good .tag { background:var(--blue); color:#fff; }
+  .meter { display:flex; justify-content:space-between; gap:10px; font-size:14px; color:var(--soft); margin-top:8px; }
+  .meter b { color:var(--blue); }
+  .meter .over { color:var(--coral); font-weight:700; }
+
+  /* step 4 */
+  .about { background:#fff; border:1px solid var(--line); border-radius:14px; padding:18px 20px; }
+  .about .t { font-family:var(--head); font-weight:800; font-size:18px; margin-bottom:8px; }
+  .about .row { display:flex; gap:10px; align-items:flex-end; }
+  .about .row + .row { margin-top:6px; }
+  .about .row .block { flex:none; width:128px; text-align:center; margin:0 0 6px; font-size:13px; }
+  .fold { display:flex; align-items:center; gap:10px; margin:14px 0 10px; font-size:14px; }
+  .fold::before, .fold::after { content:''; flex:1; border-top:2px dashed var(--coral); }
+  .fold b { color:var(--coral); font-family:var(--head); }
+  .faded i { display:block; height:8px; background:#ECEAE3; border-radius:6px; }
+  .faded i + i { margin-top:7px; }
+  .ex p { margin-top:6px; font-size:15px; }
+  .ex small { font-family:var(--head); font-weight:800; font-size:11px; letter-spacing:.12em; }
+
+  /* step 5 */
+  .opt { border:1px solid var(--line); background:var(--paper); border-radius:99px; padding:7px 14px; font-size:15px; margin:0 6px 8px 0; }
+  .opt[aria-pressed="true"] { background:var(--blue); color:#fff; border-color:var(--blue); }
+  .flow { display:flex; align-items:stretch; gap:8px; }
+  .fc { flex:1; background:#fff; border:1px solid var(--line); border-radius:12px; overflow:hidden; }
+  .fc .th { padding:12px; text-align:center; font-family:var(--head); font-weight:800; font-size:12px; letter-spacing:.1em; text-transform:uppercase; }
+  .fc p { padding:10px 12px; font-size:14.5px; color:var(--soft); }
+  .flow .arr { font-family:var(--head); font-weight:800; color:var(--blue); align-self:center; font-size:20px; }
+  .fpreview { display:flex; gap:14px; align-items:center; margin-top:14px; background:#fff; border:1px solid var(--line); border-radius:12px; padding:12px; }
+  .fthumb { width:96px; height:52px; border-radius:8px; background:var(--ink); color:var(--gold); font-family:var(--head); font-weight:800; font-size:11px; display:flex; align-items:center; justify-content:center; text-align:center; padding:6px; flex:none; }
+  .fpreview b { font-family:var(--head); display:block; }
+  .fpreview span { font-size:14px; color:var(--soft); }
+
+  /* done + nav */
+  .doneq { margin-top:28px; display:flex; gap:14px; align-items:center; background:var(--blue); color:#fff; border-radius:16px; padding:18px 22px; cursor:pointer; }
+  .doneq input { width:26px; height:26px; accent-color:var(--gold); flex:none; cursor:pointer; }
+  .doneq b { font-family:var(--head); }
+  .nav { display:flex; justify-content:space-between; gap:12px; margin:24px auto 0; }
+  .btn { border:0; border-radius:12px; padding:13px 20px; font-family:var(--head); font-weight:800; font-size:15px; text-decoration:none; display:inline-block; }
+  .btn.next { background:var(--gold); color:var(--ink); }
+  .btn.back { background:transparent; border:1px solid var(--line); color:var(--soft); }
+  .btn.dark { background:var(--ink); color:#fff; }
+
+  /* finish */
+  .check { display:flex; gap:14px; align-items:center; background:#fff; border:1px solid var(--line); border-radius:14px; padding:14px 18px; cursor:pointer; }
+  .check + .check { margin-top:8px; }
+  .check input { width:24px; height:24px; accent-color:var(--blue); flex:none; cursor:pointer; }
+  .check .sn { font-family:var(--head); font-weight:800; color:var(--blue); width:16px; }
+  .check .tx { flex:1; }
+  .check .tx b { font-family:var(--head); }
+  .check .pt { font-family:var(--head); font-weight:800; font-size:10px; letter-spacing:.12em; text-transform:uppercase; color:var(--soft); background:var(--paper); border:1px solid var(--line); border-radius:99px; padding:3px 9px; }
+  .check.is-done { border-color:var(--blue); background:var(--blue-soft); }
+  .check.is-done .tx { text-decoration:line-through; text-decoration-color:rgba(32,21,212,.5); }
+  .score { font-family:var(--head); font-weight:800; color:var(--blue); margin-top:12px; }
+  .prompt { position:relative; background:var(--ink); color:#F2F0E8; border-radius:14px; padding:20px 104px 20px 22px; font-size:15.5px; white-space:pre-wrap; }
+  .copy { position:absolute; top:12px; right:12px; background:var(--gold); color:var(--ink); border:0; border-radius:8px; font-family:var(--head); font-weight:800; font-size:13px; padding:7px 12px; }
+  .bannermock { height:64px; border-radius:10px; background:var(--ink); position:relative; overflow:hidden; display:flex; flex-direction:column; justify-content:center; align-items:flex-end; padding-right:18px; }
+  .bannermock b { color:var(--gold); font-family:var(--head); font-size:15px; }
+  .bannermock span { color:#CFCDC4; font-size:12px; }
+  .bannermock::before { content:''; position:absolute; left:14px; bottom:-24px; width:52px; height:52px; border-radius:50%; background:#3A3A3A; border:3px solid #fff; }
+  .anna { display:flex; gap:16px; align-items:center; }
+  .badge { width:52px; height:52px; border-radius:50%; background:var(--ink); color:var(--gold); font-family:var(--head); font-weight:800; display:flex; align-items:center; justify-content:center; flex:none; }
+  footer { margin-top:70px; padding:26px 0 40px; border-top:1px solid var(--line); font-size:14px; color:var(--soft); }
+  footer .wrap { display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+  .sr { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); }
+
+  @media (max-width:760px) {
+    body { font-size:16px; }
+    .head { grid-template-columns:1fr 120px; gap:16px; }
+    .num { font-size:58px; }
+    .phone { border-width:5px; border-radius:18px; }
+    .ph-banner { height:34px; } .ph-avatar { width:32px; height:32px; top:16px; left:8px; }
+    .ph-body { padding:18px 8px 8px; } .feat i { height:20px; } .tagp { font-size:8px; } .timer { font-size:11px; }
+    .grid2, .grid3 { grid-template-columns:1fr; }
+    .grid4 { grid-template-columns:1fr 1fr; }
+    .tab span { display:none; }
+    .tabs { gap:4px; }
+    .flow { flex-direction:column; } .flow .arr { transform:rotate(90deg); }
+    .swap { flex-direction:column; align-items:flex-start; gap:2px; }
+    .swap .ar { display:none; }
+    .prompt { padding:52px 18px 18px; }
+    .about .row { flex-direction:column; align-items:stretch; gap:0; }
+    .about .row .block { width:auto; align-self:flex-start; }
+    .check .pt { display:none; }
+  }
+  @media (prefers-reduced-motion:reduce) { .step.on { animation:none; } }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="bar"><span>Anna Stoilova</span><span>A gift for Merry &amp; Unapologetic</span></div>
+    <h1>The 5-Second <em>Profile.</em></h1>
+    <p class="sub">Make your LinkedIn say what you do, <span>without bragging.</span></p>
+    <p class="q">Every visitor asks one question: <b>“Is this person relevant to me?”</b> The rule here: if you can point to it, you can say it.</p>
+    <div class="row"><span class="meta">25 minutes · 5 steps · your progress saves in this browser</span><a class="pdf" href="the-5-second-profile.pdf" download>Prefer paper? Download the PDF</a></div>
+  </div>
+</header>
+
+<nav class="stepper" aria-label="Steps"><div class="wrap tabs" id="tabs"></div></nav>
+
+<main class="wrap">
+
+  <!-- STEP 1 -->
+  <section class="step" data-title="5-second test" aria-labelledby="h1s">
+    <div class="head">
+      <div>
+        <div class="num">1</div>
+        <h2 id="h1s">Take the 5-second test</h2>
+        <p class="one">Open your profile on your phone. Look for five seconds. <b>Then answer as a stranger would.</b></p>
+        <span class="chip">3 minutes</span>
+      </div>
+      <div class="phone-wrap" aria-hidden="true"><span class="timer">0:05</span><div class="phone p1"></div></div>
+    </div>
+    <h3>Rate each answer</h3>
+    <div class="card">
+      <div class="rate" data-q="q1"><span class="qn">1</span><span class="qt">What does this person do?</span><span class="pills"></span></div>
+      <div class="rate" data-q="q2"><span class="qn">2</span><span class="qt">Who should get in touch?</span><span class="pills"></span></div>
+      <div class="rate" data-q="q3"><span class="qn">3</span><span class="qt">What should I do next?</span><span class="pills"></span></div>
+    </div>
+    <h3>Quick photo check</h3>
+    <div class="grid4">
+      <div class="card icon"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="20" fill="#FFF3CF" stroke="#1A1A1A" stroke-width="2"/><circle cx="22" cy="18" r="6" fill="#1A1A1A"/><path d="M11 35c2-6 6-9 11-9s9 3 11 9" fill="#1A1A1A"/></svg>Face clear at thumbnail size</div>
+      <div class="card icon"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="18" fill="none" stroke="#1A1A1A" stroke-width="2"/><path d="M22 12v10l7 4" stroke="#2015D4" stroke-width="3" fill="none" stroke-linecap="round"/></svg>Recent, looks like you</div>
+      <div class="card icon"><svg viewBox="0 0 44 44" aria-hidden="true"><rect x="6" y="6" width="32" height="32" rx="6" fill="#ECEAE3" stroke="#1A1A1A" stroke-width="2"/><circle cx="22" cy="20" r="6" fill="#1A1A1A"/><path d="M12 38c2-6 5-8 10-8s8 2 10 8" fill="#1A1A1A"/></svg>Calm background</div>
+      <div class="card icon"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="18" fill="#FFD166" stroke="#1A1A1A" stroke-width="2"/><circle cx="16" cy="18" r="2" fill="#1A1A1A"/><circle cx="28" cy="18" r="2" fill="#1A1A1A"/><path d="M14 26c4 5 12 5 16 0" stroke="#1A1A1A" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>A smile (optional)</div>
+    </div>
+    <label class="doneq"><input type="checkbox" data-done="1"><span><b>Done when:</b> all three are rated. Anything vague is what you fix next.</span></label>
+  </section>
+
+  <!-- STEP 2 -->
+  <section class="step" data-title="Your sentence" aria-labelledby="h2s">
+    <div class="num">2</div>
+    <h2 id="h2s">Write your sentence, then find your facts</h2>
+    <p class="one">One sentence, three facts. <b>Everything else is built from these.</b></p>
+    <span class="chip">7 minutes</span>
+
+    <h3>Your sentence</h3>
+    <div class="card">
+      <div class="toggle" role="group" aria-label="Sentence type"><button type="button" data-mode="biz" aria-pressed="true">I run a business</button><button type="button" data-mode="job" aria-pressed="false">I'm employed</button></div>
+      <div class="slots">
+        <span id="w1">I help</span><input class="field" data-k="s1" aria-labelledby="w1">
+        <span></span><span class="w b1" id="t1">person</span>
+        <span id="w2">achieve</span><input class="field" data-k="s2" aria-labelledby="w2">
+        <span></span><span class="w b2" id="t2">outcome</span>
+        <span id="w3">by</span><input class="field" data-k="s3" aria-labelledby="w3">
+        <span></span><span class="w b3" id="t3">how</span>
+      </div>
+      <div class="live" id="sentence" aria-live="polite"></div>
+    </div>
+    <p class="cap">Example: “I help first-time founders explain their product to investors by turning complex ideas into a focused pitch deck.”</p>
+
+    <h3>Your evidence bank: three things you actually did</h3>
+    <div class="grid3">
+      <div class="card ev"><span class="lab">Fact 1</span><textarea class="field" data-k="e1" rows="2" placeholder="I did… so that…" aria-label="Fact 1"></textarea></div>
+      <div class="card ev"><span class="lab">Fact 2</span><textarea class="field" data-k="e2" rows="2" placeholder="I did… so that…" aria-label="Fact 2"></textarea></div>
+      <div class="card ev"><span class="lab">Fact 3</span><textarea class="field" data-k="e3" rows="2" placeholder="I did… so that…" aria-label="Fact 3"></textarea></div>
+    </div>
+
+    <h3>Say it without shrinking it</h3>
+    <div class="swap"><s>“I just helped out with the launch”</s><span class="ar">→</span><b>“I led the launch in three markets”</b></div>
+    <div class="swap"><s>“I was involved in the new process”</s><span class="ar">→</span><b>“I designed the new process”</b></div>
+    <div class="swap"><s>“It was a team effort”</s><span class="ar">→</span><b>“I led X; the team did Y”</b></div>
+    <div class="swap"><s>“Passionate, results-driven leader”</s><span class="ar">→</span><b>The result itself, with context</b></div>
+    <label class="doneq"><input type="checkbox" data-done="2"><span><b>Done when:</b> your sentence and three facts are written. Read them aloud: if you'd say it to a colleague, it's not bragging.</span></label>
+  </section>
+
+  <!-- STEP 3 -->
+  <section class="step" data-title="Headline" aria-labelledby="h3s">
+    <div class="head">
+      <div>
+        <div class="num">3</div>
+        <h2 id="h3s">Turn your sentence into a headline</h2>
+        <p class="one">Often only the first few words show. <b>Put the useful ones first.</b></p>
+        <span class="chip">5 minutes</span>
+      </div>
+      <div class="phone p3" aria-hidden="true"></div>
+    </div>
+    <h3>Pick your formula</h3>
+    <div class="grid2">
+      <div class="card"><small>Business</small><span class="block b1">Who you help</span><span class="block b2">what changes</span><span class="sep">|</span><span class="block b3">one fact</span></div>
+      <div class="card"><small>Career</small><span class="block b1">Role · specialism</span><span class="sep">|</span><span class="block b2">what you're known for</span></div>
+    </div>
+    <h3>How it looks in a comment</h3>
+    <div class="li bad"><div class="av"></div><div class="txt"><div class="nm">Your Name</div><div class="hl">Marketing Manager at Company | Passionate about people and building teams</div></div><span class="tag">Before</span></div>
+    <div class="li good"><div class="av"></div><div class="txt"><div class="nm">Your Name</div><div class="hl">Marketing Manager · B2B software | Turning customer research into campaigns the sales team uses</div></div><span class="tag">After</span></div>
+    <p class="cap">Illustrative example.</p>
+    <h3>Try yours</h3>
+    <div class="card">
+      <textarea class="field" data-k="hl" rows="2" maxlength="220" placeholder="Who you help + what changes | one fact" aria-label="Your new headline"></textarea>
+      <div class="meter"><span><b>First words</b> should say what you do</span><span id="count">0 / 220</span></div>
+      <div class="li good" style="margin-top:12px"><div class="av"></div><div class="txt"><div class="nm">Your Name</div><div class="hl" id="hl-out">Your headline appears here</div></div><span class="tag">Yours</span></div>
+    </div>
+    <label class="doneq"><input type="checkbox" data-done="3"><span><b>Done when:</b> your new headline is saved on LinkedIn.</span></label>
+  </section>
+
+  <!-- STEP 4 -->
+  <section class="step" data-title="About opening" aria-labelledby="h4s">
+    <div class="head">
+      <div>
+        <div class="num">4</div>
+        <h2 id="h4s">Rewrite the first two lines of your About</h2>
+        <p class="one">Most visitors never click “see more”. <b>Make the lines above it count.</b></p>
+        <span class="chip">5 minutes</span>
+      </div>
+      <div class="phone p4" aria-hidden="true"></div>
+    </div>
+    <h3>Fill in your About opening</h3>
+    <div class="about">
+      <div class="t">About</div>
+      <div class="row"><span class="block b1">Your sentence</span><input class="field" data-k="a1" aria-label="About line one: your sentence"></div>
+      <div class="row"><span class="block b2">Your best fact</span><input class="field" data-k="a2" aria-label="About line two: your best fact"></div>
+      <div class="fold"><b>…see more</b></div>
+      <div class="faded"><i></i><i style="width:85%"></i><i style="width:60%"></i></div>
+    </div>
+    <p class="cap" style="font-style:normal"><button type="button" class="btn back" id="fill-about" style="padding:7px 12px;font-size:13px">Use my sentence and fact 1 from step 2</button></p>
+    <h3>Example</h3>
+    <div class="grid2 ex">
+      <div class="card bad"><small style="color:#B23A1C">Before</small><p style="color:var(--soft)">I am a dedicated and passionate professional with over 15 years of experience across a variety of…</p></div>
+      <div class="card good"><small style="color:var(--blue)">After</small><p><span style="background:var(--gold-soft)">I help mid-size companies keep good people by fixing how new managers are trained.</span> <span style="background:var(--blue-soft)">Last year I rebuilt our onboarding for 40 new team leads.</span></p></div>
+    </div>
+    <p class="cap">Illustrative example. Yellow: the sentence. Blue: the fact.</p>
+    <label class="doneq"><input type="checkbox" data-done="4"><span><b>Done when:</b> your two new lines are saved at the top of your About.</span></label>
+  </section>
+
+  <!-- STEP 5 -->
+  <section class="step" data-title="Next step" aria-labelledby="h5s">
+    <div class="head">
+      <div>
+        <div class="num">5</div>
+        <h2 id="h5s">Give visitors one next step</h2>
+        <p class="one">Someone likes what they see. Now what? <b>One clear invitation beats five links.</b></p>
+        <span class="chip">5 minutes</span>
+      </div>
+      <div class="phone p5" aria-hidden="true"></div>
+    </div>
+    <h3>Pick one action</h3>
+    <div class="grid2" id="actions">
+      <div class="card"><small>Business</small><button type="button" class="opt">Message me about [topic]</button><button type="button" class="opt">Book a call</button><button type="button" class="opt">Get my free guide</button><button type="button" class="opt">See my services</button></div>
+      <div class="card"><small>Career</small><button type="button" class="opt">Message me about [topic]</button><button type="button" class="opt">Read my talk or article</button><button type="button" class="opt">See my portfolio</button><button type="button" class="opt">Open to conversations about [topic]</button></div>
+    </div>
+    <h3>Then fill your Featured section in this order</h3>
+    <div class="flow">
+      <div class="fc"><div class="th" style="background:var(--gold)">Who I am</div><p>A post about what you do</p></div>
+      <span class="arr" aria-hidden="true">→</span>
+      <div class="fc"><div class="th" style="background:var(--blue);color:#fff">Proof</div><p>A project, talk or result</p></div>
+      <span class="arr" aria-hidden="true">→</span>
+      <div class="fc"><div class="th" style="background:var(--ink);color:#fff">Next step</div><p>Your one action, clearly titled</p></div>
+    </div>
+    <p class="cap" style="font-style:normal">Short on time? Start with the third card only.</p>
+    <h3>Give it a title that says what it is</h3>
+    <div class="swap"><s>“My website”</s><span class="ar">→</span><b>“Leadership coaching for first-time directors”</b></div>
+    <div class="swap"><s>“Free download”</s><span class="ar">→</span><b>“Investor pitch checklist: prepare your next deck”</b></div>
+    <div class="card" style="margin-top:14px">
+      <input class="field" data-k="ft" placeholder="Your Featured title" aria-label="Your Featured title">
+      <div class="fpreview"><div class="fthumb" id="f-thumb">Next step</div><div><b id="f-title">Your Featured title</b><span id="f-action">Pick one action above</span></div></div>
+    </div>
+    <label class="doneq"><input type="checkbox" data-done="5"><span><b>Done when:</b> one Featured item is live, and you've clicked it to check it opens.</span></label>
+  </section>
+
+  <!-- FINISH -->
+  <section class="step" data-title="Checklist" aria-labelledby="h6s">
+    <div class="head">
+      <div>
+        <span class="chip gold">Finish line</span>
+        <h2 id="h6s">Your 5-second checklist</h2>
+        <p class="one">Tick each one, then run the 5-second test again. <b>Can a stranger tell what you do now?</b></p>
+      </div>
+      <div class="phone p0" id="final-phone" aria-hidden="true"></div>
+    </div>
+    <div style="margin-top:24px" id="checklist">
+      <label class="check"><input type="checkbox" data-done="1"><span class="sn">1</span><span class="tx"><b>I rated my profile</b> on the 5-second test</span><span class="pt">First screen</span></label>
+      <label class="check"><input type="checkbox" data-done="2"><span class="sn">2</span><span class="tx"><b>My sentence and three facts</b> are written down</span><span class="pt">Notes</span></label>
+      <label class="check"><input type="checkbox" data-done="3"><span class="sn">3</span><span class="tx"><b>My new headline</b> is saved</span><span class="pt">Headline</span></label>
+      <label class="check"><input type="checkbox" data-done="4"><span class="sn">4</span><span class="tx"><b>My About opens</b> with my sentence and a fact</span><span class="pt">About</span></label>
+      <label class="check"><input type="checkbox" data-done="5"><span class="sn">5</span><span class="tx"><b>One Featured item</b> has a clear title and opens</span><span class="pt">Featured</span></label>
+    </div>
+    <p class="score" id="score" aria-live="polite">0 of 5 done</p>
+    <p style="margin-top:14px"><button type="button" class="btn dark" id="copy-all">Copy everything I wrote</button></p>
+
+    <h3>Want a second opinion? Paste this into Claude or ChatGPT</h3>
+    <div class="prompt" id="prompt">I want to make my LinkedIn profile clearer without exaggerating.
+
+Interview me first. Ask a few questions at a time and wait for my answers: who I want to notice my profile, what I do for them, three specific things I've done (what I did and what changed), and the one action I want visitors to take.
+
+Then write: 3 headline options under 220 characters, the first two lines of my About section, and a clear title for one Featured item.
+
+Use plain language. Only use facts I give you. If something is missing, ask me instead of making it up. Point out any phrase that sounds like a claim I can't back up, and any phrase where I'm minimising my own contribution.<button type="button" class="copy" data-copy="prompt">Copy</button></div>
+
+    <div class="grid2" style="margin-top:24px">
+      <div class="card"><small>Later: your banner</small><div class="bannermock"><b>Your outcome, in big words</b><span>Who it's for · one call to action</span></div><p class="cap" style="font-style:normal">1584 × 396 px. Keep text right of centre: your photo covers the bottom-left.</p></div>
+      <div class="card anna"><div class="badge">AS</div><p><b>Hi, I'm Anna Stoilova</b>, founder and LinkedIn coach. This is a short version of the profile sprint in my community, <b>LinkedIn Leads for Founders</b>. <a href="https://www.skool.com/linkedin/about">Keep going there</a> (optional).</p></div>
+    </div>
+  </section>
+
+  <div class="nav"><button type="button" class="btn back" id="back">← Back</button><button type="button" class="btn next" id="next">Next step →</button></div>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Anna Stoilova · LinkedIn Leads for Founders</span><a href="the-5-second-profile.pdf" download>Download the PDF</a></div></footer>
+
+<script>
+(function () {
+  var KEY = 'fsp-v1';
+  var st = {};
+  try { st = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) {}
+  st.done = st.done || {}; st.v = st.v || {}; st.r = st.r || {}; st.mode = st.mode || 'biz';
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} }
+  function $(s, c) { return (c || document).querySelector(s); }
+  function $$(s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); }
+
+  /* phones */
+  var phoneHTML = '<div class="ph-banner"><div class="ph-avatar"></div></div><div class="ph-body"><div class="ph-name"></div>' +
+    '<div class="z headline"><i></i><i style="width:70%"></i></div><div class="lbl">About</div>' +
+    '<div class="z about"><i></i><i style="width:60%"></i></div><div class="lbl">Featured</div>' +
+    '<div class="z featured"><div class="feat"><i></i><i></i><i></i></div></div></div>';
+  $$('.phone').forEach(function (p) { p.innerHTML = phoneHTML; });
+  [['p3', 'headline', 'Headline'], ['p4', 'about', 'First 2 lines'], ['p5', 'featured', 'Featured']].forEach(function (a) {
+    var z = $('.phone.' + a[0] + ' .z.' + a[1]); if (z) z.insertAdjacentHTML('afterbegin', '<span class="tagp">' + a[2] + '</span>');
+  });
+
+  /* steps */
+  var steps = $$('.step'), tabs = $('#tabs'), cur = Math.min(st.cur || 0, steps.length - 1);
+  var hm = /^#(step-([1-5])|finish)$/.exec(location.hash);
+  if (hm) cur = hm[2] ? +hm[2] - 1 : 5;
+  steps.forEach(function (s, i) {
+    var b = document.createElement('button');
+    b.type = 'button'; b.className = 'tab';
+    b.innerHTML = '<div class="track"></div><b>' + (i < 5 ? 'Step ' + (i + 1) : 'Finish') + '</b><span>' + s.dataset.title + '</span>';
+    b.addEventListener('click', function () { show(i, true); });
+    tabs.appendChild(b);
+  });
+  function show(i, scroll) {
+    cur = Math.max(0, Math.min(steps.length - 1, i)); st.cur = cur; save();
+    steps.forEach(function (s, j) { s.classList.toggle('on', j === cur); });
+    $$('.tab', tabs).forEach(function (t, j) { t.classList.toggle('on', j === cur); t.classList.toggle('ok', j !== cur && (j < 5 ? !!st.done[j + 1] : false)); t.setAttribute('aria-current', j === cur ? 'step' : 'false'); });
+    $('#back').style.visibility = cur ? 'visible' : 'hidden';
+    $('#next').textContent = cur === steps.length - 1 ? 'Back to step 1' : (cur === 4 ? 'See my checklist →' : 'Next step →');
+    if (scroll) window.scrollTo({ top: $('.stepper').offsetTop, behavior: 'smooth' });
+  }
+  $('#back').addEventListener('click', function () { show(cur - 1, true); });
+  $('#next').addEventListener('click', function () { show(cur === steps.length - 1 ? 0 : cur + 1, true); });
+
+  /* done state, synced everywhere */
+  function renderDone() {
+    $$('[data-done]').forEach(function (c) { c.checked = !!st.done[c.dataset.done]; });
+    $$('.check').forEach(function (l) { l.classList.toggle('is-done', $('input', l).checked); });
+    var n = [1, 2, 3, 4, 5].filter(function (k) { return st.done[k]; }).length;
+    $('#score').textContent = n === 5 ? 'All 5 done. Run the 5-second test once more and see the difference.' : n + ' of 5 done';
+    $$('.phone').forEach(function (p) {
+      p.classList.toggle('fixed-headline', !!st.done[3]);
+      p.classList.toggle('fixed-about', !!st.done[4]);
+      p.classList.toggle('fixed-featured', !!st.done[5]);
+    });
+    show(cur, false);
+  }
+  $$('[data-done]').forEach(function (c) {
+    c.addEventListener('change', function () { st.done[c.dataset.done] = c.checked; save(); renderDone(); });
+  });
+
+  /* step 1 ratings */
+  $$('.rate').forEach(function (r) {
+    var q = r.dataset.q, box = $('.pills', r);
+    ['Clear', 'Vague', "Can't tell"].forEach(function (lab, i) {
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = 'pill' + (i ? ' v' : ''); b.textContent = lab;
+      b.setAttribute('aria-pressed', st.r[q] === lab ? 'true' : 'false');
+      b.addEventListener('click', function () {
+        st.r[q] = lab; save();
+        $$('.pill', box).forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      });
+      box.appendChild(b);
+    });
+  });
+
+  /* step 2 sentence builder */
+  var modes = { biz: [['I help', 'person'], ['achieve', 'outcome'], ['by', 'how']], job: [['I', 'what you do'], ['for', 'who'], ['so that', 'what improves']] };
+  function setMode(m) {
+    st.mode = m; save();
+    $$('.toggle button').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.mode === m ? 'true' : 'false'); });
+    modes[m].forEach(function (w, i) { $('#w' + (i + 1)).textContent = w[0]; $('#t' + (i + 1)).textContent = w[1]; });
+    renderSentence();
+  }
+  function sentence() {
+    var v = st.v, m = modes[st.mode];
+    if (!v.s1 && !v.s2 && !v.s3) return '';
+    return m[0][0] + ' ' + (v.s1 || '…') + ' ' + m[1][0] + ' ' + (v.s2 || '…') + ' ' + m[2][0] + ' ' + (v.s3 || '…') + '.';
+  }
+  function esc(s) { return s.replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function renderSentence() {
+    var v = st.v, m = modes[st.mode], el = $('#sentence');
+    if (!sentence()) { el.textContent = 'Your sentence appears here as you type.'; return; }
+    el.innerHTML = esc(m[0][0]) + ' <mark>' + esc(v.s1 || '…') + '</mark> ' + esc(m[1][0]) + ' <mark>' + esc(v.s2 || '…') + '</mark> ' + esc(m[2][0]) + ' <mark>' + esc(v.s3 || '…') + '</mark>.';
+  }
+  $$('.toggle button').forEach(function (b) { b.addEventListener('click', function () { setMode(b.dataset.mode); }); });
+
+  /* fields */
+  function renderFields() {
+    var v = st.v, hl = v.hl || '';
+    $('#count').textContent = hl.length + ' / 220';
+    $('#hl-out').textContent = hl || 'Your headline appears here';
+    $('#f-title').textContent = v.ft || 'Your Featured title';
+    $('#f-action').textContent = v.act || 'Pick one action above';
+    $('#f-thumb').textContent = (v.ft || 'Next step').split(' ').slice(0, 5).join(' ');
+    renderSentence();
+  }
+  $$('[data-k]').forEach(function (f) {
+    f.value = st.v[f.dataset.k] || '';
+    f.addEventListener('input', function () { st.v[f.dataset.k] = f.value; save(); renderFields(); });
+  });
+  $('#fill-about').addEventListener('click', function () {
+    var s = sentence(); if (s) st.v.a1 = s;
+    if (st.v.e1) st.v.a2 = st.v.e1;
+    save(); $$('[data-k="a1"],[data-k="a2"]').forEach(function (f) { f.value = st.v[f.dataset.k] || ''; });
+  });
+
+  /* step 5 actions */
+  $$('#actions .opt').forEach(function (b) {
+    b.setAttribute('aria-pressed', st.v.act === b.textContent ? 'true' : 'false');
+    b.addEventListener('click', function () {
+      st.v.act = b.textContent; save();
+      $$('#actions .opt').forEach(function (x) { x.setAttribute('aria-pressed', x.textContent === st.v.act && x === b ? 'true' : 'false'); });
+      renderFields();
+    });
+  });
+
+  /* copy */
+  function copy(text, btn, label) {
+    var done = function () { btn.textContent = 'Copied'; setTimeout(function () { btn.textContent = label; }, 1600); };
+    if (navigator.clipboard) navigator.clipboard.writeText(text).then(done, done); else done();
+  }
+  $$('[data-copy]').forEach(function (b) {
+    b.addEventListener('click', function () { copy($('#' + b.dataset.copy).firstChild.textContent.trim(), b, 'Copy'); });
+  });
+  $('#copy-all').addEventListener('click', function () {
+    var v = st.v, out = ['MY 5-SECOND PROFILE', ''];
+    if (sentence()) out.push('My sentence: ' + sentence());
+    ['e1', 'e2', 'e3'].forEach(function (k, i) { if (v[k]) out.push('Fact ' + (i + 1) + ': ' + v[k]); });
+    if (v.hl) out.push('', 'Headline: ' + v.hl);
+    if (v.a1 || v.a2) out.push('', 'About opening:', v.a1 || '', v.a2 || '');
+    if (v.act) out.push('', 'Next step: ' + v.act);
+    if (v.ft) out.push('Featured title: ' + v.ft);
+    copy(out.join('\n'), $('#copy-all'), 'Copy everything I wrote');
+  });
+
+  setMode(st.mode);
+  renderFields();
+  renderDone();
+})();
+</script>
+</body>
+</html>
